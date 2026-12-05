@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1a3d6d">
+<meta name="description" content="ESL Teen Warm-Ups &amp; Engagement Toolkit — warm-ups, chat prompts, sentence-building tasks, impromptu speaking and a game-based plan for reluctant teenage learners.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ESL Teen Warm-Ups &amp; Engagement Toolkit">
+<meta property="og:description" content="55 sections of ready-to-use warm-ups, prompts, games and scripts for online and offline teen ESL classes.">
+<meta name="twitter:card" content="summary">
+<title>ESL Teen Warm-Ups &amp; Engagement Toolkit</title>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=o6qymY_BrmqvRjOL3EeztZpM7wdQ2b3EO6WoDsO_NZjaGVzxuYxYm9DaJCZFb9TgT2Q9r2udshgFVSpH8E5QxwH1x3yT1zBgICsDqcYlBRUdINJFaemgLcRroMTpQlUDR2LHVUJpNH-uc1q8Vlhm5w" charset="UTF-8"></script><style>
+:root{
+  --navy:#1a3d6d; --navy-dark:#132c4f; --blue:#e6edf7; --grey:#5f6b7a;
+  --border:#c9d3e0; --ink:#222; --bg:#fff;
+  --toc-w:290px; --bar-h:56px; --radius:8px;
+  --shadow:0 10px 30px rgba(15,26,40,.18);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:light;scroll-behavior:smooth}
+body{
+  margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,Helvetica,sans-serif;
+  font-size:16px;line-height:1.55;overflow-x:hidden;
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+
+/* ---------- chrome: skip link, top bar, progress ---------- */
+.skip-link{
+  position:fixed;left:8px;top:-100px;z-index:120;background:var(--navy);color:#fff;
+  padding:12px 16px;border-radius:0 0 var(--radius) var(--radius);font-weight:700;text-decoration:none
+}
+.skip-link:focus{top:0}
+
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:60;height:var(--bar-h);
+  display:flex;align-items:center;gap:10px;padding:0 12px;
+  background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);
+}
+@supports (backdrop-filter:blur(8px)){.topbar{backdrop-filter:blur(8px);background:rgba(255,255,255,.86)}}
+.topbar-title{
+  flex:1 1 auto;min-width:0;margin:0;font-size:14px;line-height:1.2;font-weight:700;color:var(--navy);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;min-width:44px;padding:0 12px;border:1px solid var(--border);border-radius:999px;
+  background:#fff;color:var(--navy);font:inherit;font-size:14px;font-weight:700;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn:hover{background:var(--blue)}
+.btn:focus-visible{outline:3px solid #7aa0d1;outline-offset:2px}
+.btn .icon{font-size:17px;line-height:1}
+.progress{
+  position:fixed;top:var(--bar-h);left:0;height:3px;width:0;z-index:61;
+  background:linear-gradient(90deg,var(--navy),#4f7db8);transition:width .12s linear;
+}
+
+/* lock the page behind the drawer */
+html.drawer-open,body.drawer-open{overflow:hidden}
+body.drawer-open{touch-action:none}
+
+/* ---------- contents drawer / sidebar ---------- */
+.backdrop{
+  position:fixed;inset:0;z-index:65;background:rgba(15,26,40,.45);
+  opacity:0;pointer-events:none;transition:opacity .2s ease;
+}
+.backdrop[data-open="true"]{opacity:1;pointer-events:auto}
+
+.toc{
+  position:fixed;top:0;bottom:0;left:0;z-index:70;width:var(--toc-w);max-width:88vw;
+  display:flex;flex-direction:column;background:#f7f9fc;border-right:1px solid var(--border);
+  transform:translateX(-102%);visibility:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,visibility 0s linear .22s;
+}
+.toc[data-open="true"]{transform:none;visibility:visible;transition:transform .22s ease,visibility 0s}
+.toc-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:10px 10px 10px 14px;border-bottom:1px solid var(--border);flex:0 0 auto;
+}
+.toc-title{margin:0;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--navy)}
+.toc-close{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border:1px solid var(--border);border-radius:999px;background:#fff;
+  color:var(--navy);font-size:20px;line-height:1;cursor:pointer
+}
+.toc-close:hover{background:var(--blue)}
+.toc-list{
+  position:relative;flex:1 1 auto;min-height:0;margin:0;padding:8px 8px 28px;
+  list-style:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+}
+.toc-list li{margin:0}
+.toc-pointer{list-style:none;margin:0}
+.toc-list a{
+  display:flex;gap:10px;align-items:baseline;padding:10px 12px;border-radius:var(--radius);
+  color:#2b3a4d;text-decoration:none;font-size:14px;line-height:1.3;
+}
+.toc-list a:hover{background:#e9eff8}
+.toc-list a:focus-visible{outline:3px solid #7aa0d1;outline-offset:1px}
+.toc-list a[aria-current="true"]{background:var(--navy);color:#fff;font-weight:700}
+.toc-list .n{flex:0 0 2.2em;font-variant-numeric:tabular-nums;font-size:12px;opacity:.65}
+.toc-list a[aria-current="true"] .n{opacity:.85}
+.toc-pointer{
+  position:absolute;left:4px;top:0;width:0;height:0;pointer-events:none;
+  border-left:7px solid var(--navy);border-top:5px solid transparent;border-bottom:5px solid transparent;
+  transform:translateY(0);transition:transform .12s ease
+}
+.js .toc-pointer{display:block}
+.toc-pointer{display:none}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:14px;bottom:14px;z-index:55;
+  width:48px;height:48px;border-radius:999px;border:1px solid var(--border);
+  background:#fff;color:var(--navy);font-size:18px;font-weight:700;cursor:pointer;
+  box-shadow:0 6px 18px rgba(15,26,40,.18);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s
+}
+.to-top[data-visible="true"]{opacity:1;visibility:visible}
+.to-top:hover{background:var(--blue)}
+
+/* ---------- content ---------- */
+.page{max-width:900px;margin:0 auto;padding:calc(var(--bar-h) + 18px) 16px 72px}
+h1{color:var(--navy);font-size:clamp(21px,4.8vw,27px);line-height:1.22;margin:0 0 6px}
+.subtitle{color:var(--grey);margin:0 0 20px;font-size:clamp(13px,.85rem + .2vw,14.5px)}
+h2{
+  color:var(--navy);font-size:clamp(17px,1.05rem + .5vw,19px);line-height:1.28;
+  margin:30px 0 8px;padding-bottom:5px;border-bottom:2px solid var(--blue);
+  scroll-margin-top:calc(var(--bar-h) + 12px);
+}
+h3{font-size:clamp(14px,.95rem + .2vw,15px);margin:18px 0 6px;color:#333;scroll-margin-top:calc(var(--bar-h) + 12px)}
+p{margin:8px 0}
+ul,ol{margin:8px 0 14px;padding-left:22px}
+li{margin:4px 0;font-size:clamp(14px,.92rem + .2vw,15px)}
+a{color:#1f4e8c}
+strong{color:#111}
+em{color:#2c3e50}
+
+/* tables: scroll horizontally instead of squashing on phones */
+.tw{margin:10px 0 16px;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:6px}
+.tw table{margin:0;min-width:520px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--blue);color:var(--navy);font-size:13px}
+
+.script{
+  background:#f6f8fb;border:1px solid var(--border);border-radius:var(--radius);
+  padding:12px 14px;margin:10px 0 14px;white-space:pre-line;overflow-wrap:break-word;
+  font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace;
+  font-size:clamp(12px,.78rem + .25vw,13px);line-height:1.5;
+}
+.tip{
+  background:#fff8e1;border-left:4px solid #f0b429;border-radius:0 var(--radius) var(--radius) 0;
+  padding:10px 12px;margin:12px 0;font-size:clamp(13.5px,.9rem + .2vw,14.5px);
+}
+main:focus{outline:none}
+.note{color:var(--grey);font-size:12px;margin-top:24px}
+code{background:#eef2f8;border-radius:4px;padding:1px 5px;font-family:ui-monospace,Consolas,monospace;font-size:.92em}
+
+/* ---------- tablet ---------- */
+@media (min-width:600px){
+  .page{padding-left:24px;padding-right:24px}
+  h2{margin-top:34px}
+}
+
+/* ---------- desktop: contents becomes a permanent sidebar ---------- */
+@media (min-width:1024px){
+  .toc{transform:none;visibility:visible;box-shadow:none;max-width:none}
+  .toc-close,.toc-toggle{display:none}
+  .backdrop{display:none}
+  .toc-pointer{display:block}
+  .topbar{padding-left:calc(var(--toc-w) + 20px)}
+  .page{
+    margin-left:var(--toc-w);
+    max-width:none;
+    padding:calc(var(--bar-h) + 26px) 40px 96px;
+  }
+  .page>h1,.page>.subtitle{max-width:900px}
+  h2{max-width:900px}
+}
+@media (min-width:1400px){
+  .page{padding-right:64px}
+  .page>*{max-width:980px}
+}
+
+/* ---------- large tap targets on touch ---------- */
+@media (hover:none){
+  .toc-list a{padding:12px}
+}
+
+/* ---------- print-only contents ---------- */
+.print-toc{display:none}
+.print-toc h2{font-size:13pt;margin:0 0 6pt}
+.print-toc ol{columns:2;column-gap:10mm;padding-left:6mm;margin:0 0 10pt}
+.print-toc li{font-size:9pt;margin:0 0 2pt;break-inside:avoid}
+
+/* ---------- print ---------- */
+@media print{
+  @page{margin:14mm}
+  .skip-link,.topbar,.progress,.toc,.backdrop,.to-top,.toc-toggle{display:none!important}
+  .print-toc{display:block}
+  body{overflow:visible;font-size:11pt}
+  .page{margin:0;max-width:none;padding:0}
+  h2,h3{page-break-after:avoid;break-after:avoid}
+  .script,tr,.tip{page-break-inside:avoid;break-inside:avoid}
+  thead{display:table-header-group}
+  .tw{overflow:visible}
+  .tw table{min-width:0}
+  table{font-size:9.5pt}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn toc-toggle" type="button" aria-controls="toc" aria-expanded="false" aria-label="Contents">
+    <span class="icon" aria-hidden="true">☰</span><span class="btn-label">Contents</span>
+  </button>
+  <p class="topbar-title">ESL Teen Warm-Ups &amp; Engagement Toolkit</p>
+</header>
+<div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+<div class="backdrop" data-open="false" aria-hidden="true"></div>
+
+<nav class="toc" id="toc" aria-label="Table of contents" aria-hidden="false">
+  <div class="toc-head">
+    <h2 class="toc-title">Contents</h2>
+    <button class="toc-close" type="button" data-close-toc aria-label="Close contents">×</button>
+  </div>
+  <div class="toc-pointer" aria-hidden="true"></div>
+  <ol class="toc-list" id="toc-list">
+    <li><a href="#part-1"><span class="n">1</span><span>General low-pressure warm-ups (2–3 min)</span></a></li>
+    <li><a href="#part-2"><span class="n">2</span><span>Interactive warm-up generator: 15 low-pressure digital prompts</span></a></li>
+    <li><a href="#part-3"><span class="n">3</span><span>Would You Rather vs Hot Takes: 35 low-stakes prompts</span></a></li>
+    <li><a href="#part-4"><span class="n">4</span><span>More This or That ideas for teens</span></a></li>
+    <li><a href="#part-5"><span class="n">5</span><span>Adapting for absolute beginners</span></a></li>
+    <li><a href="#part-6"><span class="n">6</span><span>Chat-box warm-ups and the chat waterfall</span></a></li>
+    <li><a href="#part-7"><span class="n">7</span><span>More sentence-building warm-up ideas</span></a></li>
+    <li><a href="#part-8"><span class="n">8</span><span>How to handle quiet students in classes</span></a></li>
+    <li><a href="#part-9"><span class="n">9</span><span>Handling a lazy and “one-word-answer” student</span></a></li>
+    <li><a href="#part-10"><span class="n">10</span><span>5-minute timer template</span></a></li>
+    <li><a href="#part-11"><span class="n">11</span><span>Tips for unengaged students</span></a></li>
+    <li><a href="#part-12"><span class="n">12</span><span>Upgrade the sentence activities</span></a></li>
+    <li><a href="#part-13"><span class="n">13</span><span>Exit ticket ideas</span></a></li>
+    <li><a href="#part-14"><span class="n">14</span><span>How to engage students in sentence building, speaking skills polishing, and impromptu speaking</span></a></li>
+    <li><a href="#part-15"><span class="n">15</span><span>Low-prep vocabulary warm-ups</span></a></li>
+    <li><a href="#part-16"><span class="n">16</span><span>Impromptu speaking: 6 examples for each category</span></a></li>
+    <li><a href="#part-17"><span class="n">17</span><span>Special plan: reluctant, silent 15–16-year-old boy</span></a></li>
+    <li><a href="#part-18"><span class="n">18</span><span>Two-word games for him</span></a></li>
+    <li><a href="#part-19"><span class="n">19</span><span>How to get him to type two words instead of one</span></a></li>
+    <li><a href="#part-20"><span class="n">20</span><span>A or B quick-fire chat questions</span></a></li>
+    <li><a href="#part-21"><span class="n">21</span><span>Point game format</span></a></li>
+    <li><a href="#part-22"><span class="n">22</span><span>How to use the point system with him</span></a></li>
+    <li><a href="#part-23"><span class="n">23</span><span>Script to start the next lesson</span></a></li>
+    <li><a href="#part-24"><span class="n">24</span><span>Upgrade phrases: getting one more word</span></a></li>
+    <li><a href="#part-25"><span class="n">25</span><span>Handling silent refusal</span></a></li>
+    <li><a href="#part-26"><span class="n">26</span><span>Script for the end of the lesson</span></a></li>
+    <li><a href="#part-27"><span class="n">27</span><span>Using a timer with him</span></a></li>
+    <li><a href="#part-28"><span class="n">28</span><span>Tracking his score visually</span></a></li>
+    <li><a href="#part-29"><span class="n">29</span><span>Extremely brief warm-ups for a 45-min class</span></a></li>
+    <li><a href="#part-30"><span class="n">30</span><span>Script for our first 2 minutes</span></a></li>
+    <li><a href="#part-31"><span class="n">31</span><span>What to do when the timer runs out</span></a></li>
+    <li><a href="#part-32"><span class="n">32</span><span>3 ultra-short warm-up templates</span></a></li>
+    <li><a href="#part-33"><span class="n">33</span><span>Scoreboard in chat</span></a></li>
+    <li><a href="#part-34"><span class="n">34</span><span>Next phase after warm-up</span></a></li>
+    <li><a href="#part-35"><span class="n">35</span><span>How to transition from games to work</span></a></li>
+    <li><a href="#part-36"><span class="n">36</span><span>Handling zero points</span></a></li>
+    <li><a href="#part-37"><span class="n">37</span><span>Wrapping up the class</span></a></li>
+    <li><a href="#part-38"><span class="n">38</span><span>Wrap-up script for chat</span></a></li>
+    <li><a href="#part-39"><span class="n">39</span><span>How to start the next class</span></a></li>
+    <li><a href="#part-40"><span class="n">40</span><span>Follow-up message template</span></a></li>
+    <li><a href="#part-41"><span class="n">41</span><span>How to handle him leaving early</span></a></li>
+    <li><a href="#part-42"><span class="n">42</span><span>Quick review game script</span></a></li>
+    <li><a href="#part-43"><span class="n">43</span><span>How to handle him saying “I don’t know”</span></a></li>
+    <li><a href="#part-44"><span class="n">44</span><span>Reward system idea for next time</span></a></li>
+    <li><a href="#part-45"><span class="n">45</span><span>How to adapt if he is quiet today</span></a></li>
+    <li><a href="#part-46"><span class="n">46</span><span>How to transition if he gets frustrated</span></a></li>
+    <li><a href="#part-47"><span class="n">47</span><span>A game to build vocabulary</span></a></li>
+    <li><a href="#part-48"><span class="n">48</span><span>How to handle a sudden internet drop</span></a></li>
+    <li><a href="#part-49"><span class="n">49</span><span>3-question rapid-fire script</span></a></li>
+    <li><a href="#part-50"><span class="n">50</span><span>How to handle a technical glitch mid-game</span></a></li>
+    <li><a href="#part-51"><span class="n">51</span><span>How to celebrate a small win together</span></a></li>
+    <li><a href="#part-52"><span class="n">52</span><span>A reset phrase for a bad mood</span></a></li>
+    <li><a href="#part-53"><span class="n">53</span><span>What actually goes wrong — one shared rulebook</span></a></li>
+    <li><a href="#part-54"><span class="n">54</span><span>Quick teacher tips (master list)</span></a></li>
+    <li><a href="#part-55"><span class="n">55</span><span>Quick-reference 45-minute class frame</span></a></li>
+  </ol>
+</nav>
+
+<main class="page" id="content">
+<div class="print-toc" aria-hidden="true">
+  <h2>Contents</h2>
+  <ol>
+      <li>1. General low-pressure warm-ups (2–3 min)</li>
+      <li>2. Interactive warm-up generator: 15 low-pressure digital prompts</li>
+      <li>3. Would You Rather vs Hot Takes: 35 low-stakes prompts</li>
+      <li>4. More This or That ideas for teens</li>
+      <li>5. Adapting for absolute beginners</li>
+      <li>6. Chat-box warm-ups and the chat waterfall</li>
+      <li>7. More sentence-building warm-up ideas</li>
+      <li>8. How to handle quiet students in classes</li>
+      <li>9. Handling a lazy and “one-word-answer” student</li>
+      <li>10. 5-minute timer template</li>
+      <li>11. Tips for unengaged students</li>
+      <li>12. Upgrade the sentence activities</li>
+      <li>13. Exit ticket ideas</li>
+      <li>14. How to engage students in sentence building, speaking skills polishing, and impromptu speaking</li>
+      <li>15. Low-prep vocabulary warm-ups</li>
+      <li>16. Impromptu speaking: 6 examples for each category</li>
+      <li>17. Special plan: reluctant, silent 15–16-year-old boy</li>
+      <li>18. Two-word games for him</li>
+      <li>19. How to get him to type two words instead of one</li>
+      <li>20. A or B quick-fire chat questions</li>
+      <li>21. Point game format</li>
+      <li>22. How to use the point system with him</li>
+      <li>23. Script to start the next lesson</li>
+      <li>24. Upgrade phrases: getting one more word</li>
+      <li>25. Handling silent refusal</li>
+      <li>26. Script for the end of the lesson</li>
+      <li>27. Using a timer with him</li>
+      <li>28. Tracking his score visually</li>
+      <li>29. Extremely brief warm-ups for a 45-min class</li>
+      <li>30. Script for our first 2 minutes</li>
+      <li>31. What to do when the timer runs out</li>
+      <li>32. 3 ultra-short warm-up templates</li>
+      <li>33. Scoreboard in chat</li>
+      <li>34. Next phase after warm-up</li>
+      <li>35. How to transition from games to work</li>
+      <li>36. Handling zero points</li>
+      <li>37. Wrapping up the class</li>
+      <li>38. Wrap-up script for chat</li>
+      <li>39. How to start the next class</li>
+      <li>40. Follow-up message template</li>
+      <li>41. How to handle him leaving early</li>
+      <li>42. Quick review game script</li>
+      <li>43. How to handle him saying “I don’t know”</li>
+      <li>44. Reward system idea for next time</li>
+      <li>45. How to adapt if he is quiet today</li>
+      <li>46. How to transition if he gets frustrated</li>
+      <li>47. A game to build vocabulary</li>
+      <li>48. How to handle a sudden internet drop</li>
+      <li>49. 3-question rapid-fire script</li>
+      <li>50. How to handle a technical glitch mid-game</li>
+      <li>51. How to celebrate a small win together</li>
+      <li>52. A reset phrase for a bad mood</li>
+      <li>53. What actually goes wrong — one shared rulebook</li>
+      <li>54. Quick teacher tips (master list)</li>
+      <li>55. Quick-reference 45-minute class frame</li>
+  </ol>
+</div>
+
+<h1>ESL Teen Warm-Ups &amp; Engagement Toolkit</h1>
+<p class="subtitle">For Nad Sol · Online &amp; offline teen ESL classes · Compiled 5 December 2026 · This document collects all warm-up ideas, scripts, games, prompts, strategies and classroom-management advice from the conversation.</p>
+
+
+<h2 id="part-1">Part 1 — General low-pressure warm-ups (2–3 min)</h2>
+<p>These are easy-going, carefree, non-pushy springboards to recent classes, instead of trivial questions like “How are you?” They give teens a choice, a tiny challenge, or a game format.</p>
+<h3>1.1 One word, one memory</h3>
+<ul>
+<li>Say: “Give me one word from our last lesson—any word.” Each student says one word; then explains it in 5–10 seconds: “‘Bargain’—I saw trainers for 500 rubles, but they were fake.”</li>
+<li>No preparation; recycles vocabulary naturally.</li>
+<li>If someone can’t remember, they can say, “I forgot—give me a clue.”</li>
+</ul>
+<h3>1.2 Odd one out</h3>
+<ul>
+<li>Put 4 words/phrases from recent lessons on screen: e.g. save money / spend / discount / homework. Students choose the odd one and defend it in one sentence.</li>
+<li>Great for vocabulary, grammar, or topic words. Keep it playful: “Convince me your answer is the best.”</li>
+</ul>
+<h3>1.3 Finish the sentence</h3>
+<ul>
+<li>Show a stem connected to the lesson: “The most useful thing I learned was…”, “A word I want to use more is…”, “If I could change one rule about school…”</li>
+<li>Students finish it in one short sentence. They may pass once.</li>
+</ul>
+<h3>1.4 Two-minute topic tennis</h3>
+<ul>
+<li>Choose a topic from the previous lesson: technology, money, travel, or school rules. Students alternate giving one-word or one-phrase associations: phone → battery → charger → travel → airport…</li>
+<li>Fast, energetic, non-judgemental. Add: “You can repeat a word only if you explain why.”</li>
+</ul>
+<h3>1.5 This or That—but justify it</h3>
+<ul>
+<li>Show two options: online lessons vs. real school, sweet vs. salty popcorn, a week without Wi-Fi vs. a week without music. Students choose and give a one-sentence reason.</li>
+<li>“I’d choose Wi-Fi because…” is enough.</li>
+</ul>
+<h3>1.6 Would You Rather: impossible edition</h3>
+<ul>
+<li>Use silly dilemmas: “Would you rather speak every language but sing badly, or sing perfectly but speak only one language?” Students answer briefly and can invent a reason.</li>
+<li>No “correct” answer, so nobody feels tested. Connect to grammar: “I would rather… because…”</li>
+</ul>
+<h3>1.7 Rate it from 1 to 10</h3>
+<ul>
+<li>Put a simple prompt on screen: Monday mornings, group projects, spicy food, long bus rides, learning new words. Students give a number and one reason.</li>
+<li>“I give group projects a 4 because people don’t always do their part.”</li>
+</ul>
+<h3>1.8 Last letter chain</h3>
+<ul>
+<li>Start with a lesson-related word: travel. The next student must say a word beginning with its last letter: travel → learn → nature → exercise…</li>
+<li>Keep it to 90 seconds; then ask them to choose their favourite word and use it in a sentence.</li>
+</ul>
+<h3>1.9 Three-second challenge</h3>
+<ul>
+<li>Give a category from the recent unit: things you can do on your phone, adjectives for people, words connected with money. Students have three seconds to name one item each.</li>
+<li>Use a visible timer, but make the goal participation—not winning. If they freeze, they can say “skip” and the next person continues.</li>
+</ul>
+<h3>1.10 Fix my sentence</h3>
+<ul>
+<li>Say a deliberately silly sentence using recent grammar or vocabulary: “Yesterday I buyed three pizza because I am very hungry.” Students correct it and explain briefly.</li>
+<li>Very low pressure because the teacher makes the mistake. Excellent for revisiting grammar without a formal drill.</li>
+</ul>
+<h3>1.11 Easy ways to connect to class</h3>
+<ul>
+<li>Keep a running “word wall” in the chat or on a slide: students add one useful word/phrase from the previous lesson.</li>
+<li>Use a “mystery object”: show an object or emoji connected to the unit; students guess its connection in one sentence.</li>
+<li>Try “teacher’s bad idea”: present an absurd plan related to the topic—“Let’s ban homework but make school start at 6 a.m.”—and ask students to react with one reason.</li>
+<li>Let students choose between A/B/C prompts rather than answering one compulsory question.</li>
+</ul>
+<p>Good default routine: one revision game (60–90 seconds) + one light opinion prompt (60–90 seconds).</p>
+<h2 id="part-2">Part 2 — Interactive warm-up generator: 15 low-pressure digital prompts</h2>
+<p><strong>Formula:</strong> [Recent lesson word/grammar point] + [tiny choice] + [one-word or one-sentence response].</p>
+<div class="tw"><table>
+<thead><tr><th>Topic</th><th>Timer</th><th>Prompt type</th><th>Example</th></tr></thead>
+<tr><td>Vocabulary review</td><td>2 min</td><td>One-word recall</td><td>Type one word from last lesson that means “very good”.</td></tr>
+<tr><td>Grammar</td><td>2 min</td><td>Correct the sentence</td><td>Find the mistake: <em>I have went to school yesterday.</em></td></tr>
+<tr><td>Speaking</td><td>2 min</td><td>This or That</td><td>Cats or dogs? Type A or B, then one reason.</td></tr>
+<tr><td>Listening</td><td>2 min</td><td>Emoji reaction</td><td>React with an emoji: how do you feel about Monday mornings?</td></tr>
+<tr><td>Creative thinking</td><td>3 min</td><td>Finish the sentence</td><td>If I could invent one app, it would…</td></tr>
+<tr><td>Opinion</td><td>2 min</td><td>Hot take</td><td>Homework should be illegal. Agree or disagree?</td></tr>
+<tr><td>Vocabulary</td><td>2 min</td><td>Odd one out</td><td>pizza, pasta, rice, football — which is different?</td></tr>
+<tr><td>Grammar</td><td>2 min</td><td>Sentence building</td><td>Make one sentence with <em>usually</em>.</td></tr>
+<tr><td>Topic introduction</td><td>3 min</td><td>Brainstorm</td><td>Type as many words as you can about travel in 45 seconds.</td></tr>
+<tr><td>Reading</td><td>2 min</td><td>Prediction</td><td>I show you a book cover: what do you think it is about?</td></tr>
+<tr><td>Culture</td><td>2 min</td><td>Ranking</td><td>Rank these: school, sleep, friends, phone. 1 = best.</td></tr>
+<tr><td>Pronunciation</td><td>2 min</td><td>Minimal pairs</td><td>Type <em>ship</em> or <em>sheep</em> when you hear it.</td></tr>
+<tr><td>Fluency</td><td>3 min</td><td>Word association</td><td>Say/type the first word you think of: “weekend”.</td></tr>
+<tr><td>Review</td><td>2 min</td><td>Mystery word</td><td>It begins with “b”, has 6 letters, and we used it last lesson.</td></tr>
+<tr><td>Just for fun</td><td>2 min</td><td>Emoji story</td><td>Describe your morning using only 3 emojis.</td></tr>
+</table></div>
+<h2 id="part-3">Part 3 — Would You Rather vs Hot Takes: 35 low-stakes prompts</h2>
+<p>Use Would You Rather for imagination and easy choices; use Hot Takes for short opinions. For shy teens, let them vote first in chat, then speak only if they want. Pairs or breakout rooms of 2–3 reduce pressure.</p>
+<div class="tw"><table>
+<thead><tr><th>Format</th><th>Best for</th><th>Student output</th><th>Example</th></tr></thead>
+<tr><td>Would You Rather</td><td>Fun, imagination, low stakes</td><td>A choice + short reason</td><td>Would you rather have a pet dragon or a robot?</td></tr>
+<tr><td>Hot Take</td><td>Opinions, debate, topic recycling</td><td>Agree/disagree + one reason</td><td>School should start at 10 a.m. — agree or disagree?</td></tr>
+</table></div>
+<h3>3.1 15 Would You Rather prompts</h3>
+<ol>
+<li>Would you rather have a pet dragon or a robot dog?</li>
+<li>Would you rather live in space or underwater?</li>
+<li>Would you rather be able to fly or become invisible?</li>
+<li>Would you rather eat only pizza or only ice cream for a week?</li>
+<li>Would you rather have no homework or no tests?</li>
+<li>Would you rather speak every language or play every instrument?</li>
+<li>Would you rather have a time machine or a teleporter?</li>
+<li>Would you rather be famous or very rich?</li>
+<li>Would you rather live without music or without the internet?</li>
+<li>Would you rather have a personal chef or a personal driver?</li>
+<li>Would you rather always be 10 minutes late or 1 hour early?</li>
+<li>Would you rather have a phone that never breaks or Wi-Fi everywhere?</li>
+<li>Would you rather meet your favourite singer or your favourite athlete?</li>
+<li>Would you rather live in a big city or a small village?</li>
+<li>Would you rather have a superpower or a lot of money?</li>
+</ol>
+<h3>3.2 20 Hot Takes</h3>
+<ol>
+<li>School should start later.</li>
+<li>Homework is useful.</li>
+<li>Phones should be allowed in class.</li>
+<li>Video games can teach you things.</li>
+<li>Social media is bad for teenagers.</li>
+<li>Uniforms are a good idea.</li>
+<li>Exams are the best way to test learning.</li>
+<li>Cats are better than dogs.</li>
+<li>Winter is better than summer.</li>
+<li>Online lessons are easier than face-to-face lessons.</li>
+<li>Everyone should learn English.</li>
+<li>Celebrities have an easy life.</li>
+<li>Money can buy happiness.</li>
+<li>Teenagers should have a job.</li>
+<li>AI will make school easier.</li>
+<li>School should start at 10 a.m.</li>
+<li>Social media makes people happier.</li>
+<li>Exams are a fair way to measure learning.</li>
+<li>Online lessons are better than classroom lessons.</li>
+<li>Money is more important than free time.</li>
+</ol>
+<p>These twenty statements are also the debate motions used later: for the two-minute debate, any statement from this bank works (see <strong>Part 16</strong>).</p>
+<p><strong>Shy-teen rule:</strong> students first react 👍/👎/🤷 in chat. Then ask only two or three volunteers: “Who chose 👍? Give me one short reason.” Nobody has to explain unless they choose to.</p>
+<h2 id="part-4">Part 4 — More This or That ideas for teens</h2>
+<p>Post as A / B in chat. Students type A or B, then optionally add: “because…”</p>
+<h3>4.1 Everyday life</h3>
+<ol>
+<li>Tea or coffee?</li><li>Sweet or salty snacks?</li><li>Morning person or night person?</li><li>City or countryside?</li><li>Beach or mountains?</li><li>Summer or winter?</li><li>Rainy day or sunny day?</li><li>Bus, bike, or walk?</li><li>Home-cooked food or takeaway?</li><li>Early bedtime or late bedtime?</li>
+</ol>
+<h3>4.2 School and screen time</h3>
+<ol>
+<li>Maths or English?</li><li>Group work or working alone?</li><li>Paper books or e-books?</li><li>Handwritten notes or typed notes?</li><li>Study with music or in silence?</li><li>Short lessons every day or one long lesson a week?</li><li>Online shopping or shopping in person?</li><li>Text messages or voice messages?</li><li>TikTok or YouTube?</li><li>A phone with no camera or a phone with no internet?</li>
+</ol>
+<h3>4.3 Fun and imagination</h3>
+<ol>
+<li>Super strength or super speed?</li><li>Be able to talk to animals or understand every language?</li><li>Live in a castle or a spaceship?</li><li>Have a dragon or a unicorn?</li><li>Time travel to the past or the future?</li><li>Be a famous singer or a famous gamer?</li><li>Have unlimited pizza or unlimited chocolate?</li><li>Meet a celebrity or win a big prize?</li><li>Have a magic backpack or a magic phone?</li><li>Be the funniest person or the smartest person in the room?</li>
+</ol>
+<h2 id="part-5">Part 5 — Adapting for absolute beginners</h2>
+<p>For A0–A1 students, remove the need to produce a full sentence. Let them respond with one word, an emoji, a number, a drawing, or a choice.</p>
+<div class="tw"><table>
+<thead><tr><th>Original prompt</th><th>Beginner version</th><th>Possible response</th></tr></thead>
+<tr><td>What did you do at the weekend?</td><td>Weekend: 😊 or 😐?</td><td>😊</td></tr>
+<tr><td>What is your favourite food?</td><td>Pizza 🍕 or sushi 🍣?</td><td>Pizza.</td></tr>
+<tr><td>Describe your ideal holiday.</td><td>Beach or mountains?</td><td>Beach.</td></tr>
+<tr><td>What do you think about social media?</td><td>Good 👍 or bad 👎?</td><td>👍.</td></tr>
+<tr><td>Explain your choice.</td><td>Why? One word.</td><td>Fun. / Cheap. / No.</td></tr>
+<tr><td>Tell me about your family.</td><td>How many people? Type a number.</td><td>4.</td></tr>
+<tr><td>What do you do in your free time?</td><td>Sport ⚽, games 🎮, music 🎵, or sleep 😴?</td><td>Games.</td></tr>
+</table></div>
+<h3>5.1 Useful sentence frames</h3>
+<ul><li>I like ___.</li><li>I don’t like ___.</li><li>My favourite ___ is ___.</li><li>I choose ___ because ___.</li><li>I think ___ is ___.</li><li>I want ___.</li><li>I can ___.</li><li>It is ___.</li></ul>
+<h3>5.2 Beginner-friendly routines</h3>
+<ul>
+<li>Emoji check-in: “Send one emoji for your mood.” No speaking required.</li>
+<li>Picture choice: show two images; students type “1” or “2”.</li>
+<li>Word hunt: “Find one food word in the picture.”</li>
+<li>Copy and change: “I like pizza.” Student changes one word: “I like sushi.”</li>
+<li>Yes/No speed round: “Do you like chocolate?” Students type yes/no.</li>
+<li>Three-word stories: “Describe your weekend in three words.”</li>
+<li>Answer for a character: “Does Spider-Man like homework? Yes or no?” This removes personal pressure while still practising language.</li>
+</ul>
+<h2 id="part-6">Part 6 — Chat-box warm-ups and the chat waterfall</h2>
+<p>Chat prompts work especially well when students are quiet, joining late, or not ready to turn on their camera. The prompt banks below are the content; the waterfall in 1.5 is only the <em>delivery</em>, so this toolkit has one set of chat prompts rather than two overlapping ones.</p>
+<h3>6.1 One-word prompts</h3>
+<ol>
+<li>Type one word to describe today.</li><li>Type one word from our last lesson.</li><li>Type one food you ate today.</li><li>Type one thing in your room that is blue.</li><li>Type one app you used today.</li><li>Type one place you want to visit.</li><li>Type one word that means “happy”.</li><li>Type one thing you can see from your window.</li><li>Type one word beginning with “S”.</li><li>Type one thing you would take to a desert island.</li><li>Type one adjective for a good friend.</li><li>Type one word connected with school.</li><li>Type one thing you can do well.</li><li>Type one word you learned this week.</li>
+</ol>
+<h3>6.2 Emoji and number prompts</h3>
+<ol>
+<li>Send an emoji for your energy level: 🔋⚡🪫.</li><li>Send one emoji for your mood.</li><li>Rate your mood from 1–10.</li><li>Send an emoji for your dream holiday.</li><li>How many hours did you sleep? Type a number.</li><li>Send an emoji for your favourite subject.</li><li>How many languages would you like to speak?</li><li>Send an emoji for the weather today.</li><li>Rate this song / food / game from 1–10.</li><li>Rate your weekend from 1–10.</li><li>Send an emoji for your favourite animal.</li><li>How many cups of tea or coffee did you have today?</li>
+</ol>
+<h3>6.3 Finish-the-sentence prompts</h3>
+<ol>
+<li>Today I feel ___.</li><li>My favourite subject is ___.</li><li>My favourite app is ___.</li><li>I can’t live without ___.</li><li>This weekend I want to ___.</li><li>A word I remember is ___.</li><li>If I had one free day, I would ___.</li><li>My dream job is ___.</li><li>The best thing about school is ___.</li><li>I’m good at ___.</li><li>Right now, I’m thinking about ___.</li>
+</ol>
+<h3>6.4 Lesson-linked prompts</h3>
+<ol>
+<li>Type one word from last lesson you remember.</li><li>Type one example of the past simple.</li><li>Type one adjective to describe this picture.</li><li>Type a sentence with “because”.</li><li>Type one thing you can do in this city.</li><li>Type one word from the unit: travel / food / technology / feelings.</li><li>Correct this sentence: “She don’t like coffee.”</li><li>Type one question you can ask a classmate.</li><li>Type one word that collocates with “make”.</li><li>Type one difference between two pictures.</li><li>Type one difference between a phone and a computer.</li><li>Type one piece of advice for a new student.</li>
+</ol>
+<h3>6.5 How to run a chat waterfall</h3>
+<p>In a waterfall, students type their answer but do not press Enter until you say “3–2–1—waterfall!” All the answers appear together, which prevents copying and gives quieter students an equal chance.</p>
+<ol>
+<li>Post the prompt on screen and in chat.</li>
+<li>Say: “Type your answer, but don’t press Enter.”</li>
+<li>Give 20–40 seconds.</li>
+<li>Count down: “3… 2… 1… waterfall!”</li>
+<li>Read a few answers aloud without names, then ask one optional follow-up: “Which answer is the funniest?” or “Who agrees with this one?”</li>
+</ol>
+<h3>6.6 Two-group variation</h3>
+<p>Split the class in two. Group A answers first; Group B then reads the waterfall and reacts to one answer with “I agree because…” or “I disagree because…”. This turns a typing task into a short speaking task without asking anyone to start from scratch.</p>
+<h3>6.7 Easy Zoom routine</h3>
+<ul>
+<li>0:00–0:30: Post a choice prompt in chat: “A or B?”</li>
+<li>0:30–1:00: Everyone types privately; then say, “Send!”</li>
+<li>1:00–1:30: Read a few answers aloud without names.</li>
+<li>1:30–2:30: Ask one optional follow-up: “Who wants to say why?”</li>
+<li>2:30–3:00: Move into the lesson with: “Great—today we’ll use some of these ideas.”</li>
+<li>For breakout rooms, send three questions in the chat, put students in pairs for three minutes, and tell them they may answer with one word, one sentence, or an emoji.</li>
+</ul>
+<h2 id="part-7">Part 7 — More sentence-building warm-up ideas</h2>
+<h3>7.1 Finish the sentence</h3>
+<ol>
+<li>I usually ___ after school.</li><li>My favourite place is ___ because ___.</li><li>I would love to ___ one day.</li><li>The best thing about my weekend is ___.</li><li>I never ___ on Sundays.</li><li>If I had a superpower, I would ___.</li><li>My friends and I often ___.</li><li>I think ___ is boring.</li><li>I can’t understand people who ___.</li><li>The most useful thing I learned recently is ___.</li>
+</ol>
+<h3>7.2 Build a sentence from three words</h3>
+<ol>
+<li>pizza / Monday / homework</li><li>dog / rain / park</li><li>phone / teacher / surprise</li><li>train / window / mountain</li><li>music / kitchen / breakfast</li><li>friend / game / weekend</li><li>cat / sofa / sleep</li><li>money / shop / shoes</li><li>winter / hot chocolate / blanket</li><li>airport / suitcase / early</li>
+</ol>
+<ul>
+<li>“I eat pizza after I finish my homework on Monday.”</li>
+<li>“My dog doesn’t like going to the park in the rain.”</li>
+<li>“I saw mountains from the train window.”</li>
+<li>“I want to buy new shoes, but I don’t have enough money.”</li>
+<li>“We arrived at the airport early with our suitcases.”</li>
+</ul>
+<h3>7.3 Sentence transformations</h3>
+<ol>
+<li>Change this into the past: “I watch a film.” → “I watched a film.”</li>
+<li>Make it negative: “She likes coffee.” → “She doesn’t like coffee.”</li>
+<li>Make it a question: “They are at school.” → “Are they at school?”</li>
+<li>Add “because”: “I like English.” → “I like English because…”</li>
+<li>Make it more interesting: “I have a dog.”</li>
+<li>Use “usually”: “I go to bed at 11.”</li>
+<li>Use “going to”: “I visit my grandmother.”</li>
+<li>Use a comparative: “This book is good.”</li>
+<li>Use “used to”: “I play football.”</li>
+<li>Make it polite: “Give me the pen.”</li>
+</ol>
+<h3>7.4 Sentence scramble</h3>
+<ul>
+<li>“yesterday / I / pizza / ate” → “I ate pizza yesterday.”</li>
+<li>“school / to / go / I / usually / at 8” → “I usually go to school at 8.”</li>
+<li>“the / is / cat / sleeping / sofa / on / the” → “The cat is sleeping on the sofa.”</li>
+<li>“you / do / like / music / what / of / kind” → “What kind of music do you like?”</li>
+<li>“have / never / I / been / to / Japan” → “I have never been to Japan.”</li>
+</ul>
+<h3>7.5 Two-minute challenge</h3>
+<ul>
+<li>Write three sentences about your ideal Saturday.</li>
+<li>Write two sentences using “because”.</li>
+<li>Write one true sentence and one false sentence about your weekend.</li>
+<li>Write a sentence with a word from last lesson.</li>
+<li>Write a sentence that makes the class laugh.</li>
+</ul>
+<h2 id="part-8">Part 8 — How to handle quiet students in classes</h2>
+<p>Quiet does not always mean unwilling or unable. Some students need processing time, a lower-risk format, or a way to participate without being the centre of attention.</p>
+<h3>8.1 Use a participation ladder</h3>
+<ol>
+<li>React: send 👍, 😂, ❤️, or 🤷.</li>
+<li>Choose: type “A” or “B”.</li>
+<li>Copy: complete “I like ___.”</li>
+<li>Type: write one word or one short sentence.</li>
+<li>Read aloud: read a sentence they have already written.</li>
+<li>Say it in pair: speak to one classmate in a breakout room.</li>
+<li>Say it to class: share one sentence with the whole group.</li>
+</ol>
+<h3>8.2 Practical teacher moves</h3>
+<ul>
+<li>Give private thinking time: “Take 20 seconds. Type your idea; don’t send it yet.”</li>
+<li>Use chat first, voice second: “You can type it now. If you want, read it aloud after.”</li>
+<li>Offer two options: instead of “What did you do?”, ask “Was it a quiet or busy weekend?”</li>
+<li>Use sentence frames: “I chose A because ___.”</li>
+<li>Use pair rehearsal: let students practise with one partner before speaking to the class.</li>
+<li>Accept minimal answers initially: “Good—now add one word: Pizza because tasty.”</li>
+<li>Do not spotlight silence: avoid “Why are you so quiet?” or repeated direct questioning.</li>
+<li>Use anonymous or whole-class response: “Everyone send one emoji at the same time.”</li>
+<li>Give a role: “You are the timekeeper / word collector / example finder.”</li>
+<li>Praise the attempt, not just accuracy: “Nice choice—can you add one reason?”</li>
+</ul>
+<h2 id="part-9">Part 9 — Handling a lazy and “one-word-answer” student</h2>
+<p>A one-word answer is not necessarily laziness; it may be a language limitation, uncertainty, tiredness, or a habit. The goal is to make expansion easy, predictable, and low-pressure—not to demand a paragraph immediately.</p>
+<h3>9.1 Use the “+1” rule</h3>
+<div class="tw"><table>
+<thead><tr><th>Student says</th><th>Teacher prompt</th><th>Target response</th></tr></thead>
+<tr><td>Pizza.</td><td>Pizza because…?</td><td>Pizza because tasty.</td></tr>
+<tr><td>Yes.</td><td>Yes, because…?</td><td>Yes, because I like it.</td></tr>
+<tr><td>Football.</td><td>Football with…?</td><td>Football with friends.</td></tr>
+<tr><td>Tired.</td><td>Tired because…?</td><td>Tired because late.</td></tr>
+<tr><td>I don’t know.</td><td>Maybe A or B?</td><td>Maybe A.</td></tr>
+<tr><td>Good.</td><td>Good for who? Why?</td><td>Good for students because…</td></tr>
+<tr><td>Messi.</td><td>Messi because…?</td><td>Messi — skill.</td></tr>
+<tr><td>Console.</td><td>Console because…?</td><td>Console because games.</td></tr>
+<tr><td>No.</td><td>No because…?</td><td>No because boring.</td></tr>
+<tr><td>Summer.</td><td>Summer because…?</td><td>Summer because warm.</td></tr>
+<tr><td>Phone.</td><td>Phone for…?</td><td>Phone for games.</td></tr>
+<tr><td>School.</td><td>School because…?</td><td>School because friends.</td></tr>
+<tr><td>Money.</td><td>Money for…?</td><td>Money for shopping.</td></tr>
+<tr><td>Car.</td><td>Car because…?</td><td>Car because fast.</td></tr>
+<tr><td>Dog.</td><td>Dog because…?</td><td>Dog because loyal.</td></tr>
+</table></div>
+<h3>9.2 Give a choice menu</h3>
+<p>Instead of “Tell me more,” show three easy extension options:</p>
+<ul>
+<li>Reason: “because…”</li><li>Example: “for example…”</li><li>Feeling: “I feel…”</li><li>Time: “usually / sometimes / never…”</li><li>Comparison: “more than…”</li><li>Opinion: “I think…”</li>
+</ul>
+<p>Say: “Choose one of these to add.” This turns a vague instruction into a manageable micro-task.</p>
+<h3>9.3 Set a fair expectation</h3>
+<ul>
+<li>“Today, I need one sentence from you in the warm-up.”</li>
+<li>“You can type it first, then decide whether to read it.”</li>
+<li>“Your sentence can be short, but it needs a subject and a verb.”</li>
+<li>“If you give me ‘pizza’, I’ll ask for one reason. That’s our deal.”</li>
+<li>“You do not need to speak for a long time—just give me one clear sentence.”</li>
+</ul>
+<p>Avoid framing this as punishment. Frame it as a predictable classroom agreement: everyone contributes one small piece; nobody has to perform.</p>
+<h2 id="part-10">Part 10 — 5-minute timer template</h2>
+<div class="tw"><table>
+<thead><tr><th>Time</th><th>Step</th><th>Teacher script</th><th>Student output</th></tr></thead>
+<tr><td>0:00–0:30</td><td>Set the task</td><td>“Type your answer, but don’t press Enter.”</td><td>One word, emoji, A/B, or short phrase</td></tr>
+<tr><td>0:30–1:00</td><td>Thinking time</td><td>“You have 30 seconds. You can use the sentence frame.”</td><td>Students prepare privately</td></tr>
+<tr><td>1:00–1:15</td><td>Waterfall</td><td>“3… 2… 1… waterfall!”</td><td>Everyone sends at once</td></tr>
+<tr><td>1:15–2:00</td><td>Read and react</td><td>“Look at the chat. Find one answer you like.”</td><td>Students read silently</td></tr>
+<tr><td>2:00–3:00</td><td>Optional voice</td><td>“Who wants to explain their answer? One sentence is enough.”</td><td>1–3 volunteers speak</td></tr>
+<tr><td>3:00–4:00</td><td>Pair upgrade</td><td>“Tell your partner your answer. Add one reason.”</td><td>Short pair exchange</td></tr>
+<tr><td>4:00–5:00</td><td>Bridge to lesson</td><td>“Today we’ll use these ideas to talk about ___.”</td><td>Students return to main topic</td></tr>
+</table></div>
+<p>Example prompt: “Type A or B: Phone or book on a long journey?” Sentence frame: “I choose ___ because ___.” Follow-up: “Who chose A? Give me one reason.” Bridge: “Today we’re talking about technology and free time, so we’ll use some of these ideas.”</p>
+<h2 id="part-11">Part 11 — Tips for unengaged students</h2>
+<ul>
+<li>First, look for the cause: fatigue, confusion, low confidence, boredom, personal stress, or a mismatch between the task and the student’s interests.</li>
+<li>Make the first task tiny: one emoji, one word, or an A/B choice.</li>
+<li>Use a timer: “You have 20 seconds; type anything connected with ‘weekend’.”</li>
+<li>Let students respond in chat before asking anyone to unmute.</li>
+<li>Use “waterfall” so responses appear together and no one is singled out.</li>
+<li>Give real choices: choose a topic, format, or role.</li>
+<li>Use short, varied cycles: chat, pair speaking, quick poll, game, listening, reading, mini-writing.</li>
+<li>Connect to their world: games, music, social media, school life, sport, fashion, travel, technology.</li>
+<li>Make progress visible: set a small, achievable goal and acknowledge progress specifically.</li>
+<li>Respond to disengagement calmly: private, specific check-in; offer an easier route back into the lesson.</li>
+</ul>
+<h3>11.1 Useful teacher phrases</h3>
+<ul>
+<li>“I noticed you’re quiet today. Do you want to type, use an emoji, or just listen for now?”</li>
+<li>“Is the task clear, or would you like an easier version?”</li>
+<li>“You can answer with one word first.”</li>
+<li>“Would you like to work with a partner or answer privately in chat?”</li>
+<li>“Let’s make this simpler: choose A or B, then we’ll build from there.”</li>
+</ul>
+<h3>11.2 A useful default plan</h3>
+<ol>
+<li>Start with a choice, not an open question.</li>
+<li>Let them type before speaking.</li>
+<li>Ask for one addition only: “because…”, “for example…”, or “with…”.</li>
+<li>Pair them with a supportive classmate for rehearsal.</li>
+<li>Give a clear, small target: “One sentence is enough today.”</li>
+<li>Notice and name any progress immediately.</li>
+</ol>
+<h2 id="part-12">Part 12 — Upgrade the sentence activities</h2>
+<h3>12.1 Add one detail</h3>
+<div class="tw"><table>
+<thead><tr><th>Start</th><th>Ask for</th><th>Example</th></tr></thead>
+<tr><td>I have a dog.</td><td>Add an adjective</td><td>I have a small dog.</td></tr>
+<tr><td>I have a dog.</td><td>Add a place</td><td>I have a dog at home.</td></tr>
+<tr><td>I have a dog.</td><td>Add a time</td><td>I have a dog that I walk every evening.</td></tr>
+<tr><td>I like music.</td><td>Add the type</td><td>I like rock music.</td></tr>
+<tr><td>I like music.</td><td>Add a reason</td><td>I like rock music because it is energetic.</td></tr>
+<tr><td>I like music.</td><td>Add a frequency</td><td>I listen to rock music every day.</td></tr>
+<tr><td>She is tall.</td><td>Add a comparison</td><td>She is taller than her brother.</td></tr>
+<tr><td>We went to the cinema.</td><td>Add when</td><td>We went to the cinema last Saturday.</td></tr>
+<tr><td>We went to the cinema.</td><td>Add with whom</td><td>We went to the cinema with my friends.</td></tr>
+<tr><td>I ate breakfast.</td><td>Add what</td><td>I ate eggs and toast for breakfast.</td></tr>
+<tr><td>I ate breakfast.</td><td>Add where</td><td>I ate breakfast in the kitchen.</td></tr>
+<tr><td>He plays football.</td><td>Add how often</td><td>He plays football twice a week.</td></tr>
+<tr><td>He plays football.</td><td>Add where</td><td>He plays football at the local sports centre.</td></tr>
+<tr><td>It is cold.</td><td>Add a result</td><td>It is cold, so I am wearing a jacket.</td></tr>
+<tr><td>I use my phone.</td><td>Add purpose</td><td>I use my phone to chat with friends.</td></tr>
+<tr><td>My friend is kind.</td><td>Add an example</td><td>My friend is kind; she helps me with homework.</td></tr>
+<tr><td>I want to travel.</td><td>Add destination</td><td>I want to travel to Japan.</td></tr>
+<tr><td>I want to travel.</td><td>Add a reason</td><td>I want to travel to Japan because I love its culture.</td></tr>
+</table></div>
+<h3>12.2 Add three things</h3>
+<p>Give students a basic sentence and ask them to add three details in 60 seconds.</p>
+<ol>
+<li>“I watched a film.” → what / when / with whom</li>
+<li>“I went to a café.” → where / what / who with</li>
+<li>“My weekend was good.” → why / what / feeling</li>
+<li>“I have a phone.” → brand / colour / how often</li>
+<li>“I like school.” → subject / reason / example</li>
+<li>“I saw a friend.” → where / when / what you did</li>
+<li>“I play a game.” → name / device / how often</li>
+<li>“I want to visit a country.” → where / when / why</li>
+<li>“I have a hobby.” → what / when / why</li>
+<li>“I use social media.” → which app / how often / why</li>
+</ol>
+<h3>12.3 Make it funnier</h3>
+<ol>
+<li>“I have a cat.” → “I have a cat that thinks it is the president.”</li>
+<li>“I like pizza.” → “I like pizza so much that I would marry a slice.”</li>
+<li>“My friend is late.” → “My friend is so late that the sun sets before he arrives.”</li>
+<li>“I did homework.” → “I did homework for six hours and became a homework zombie.”</li>
+<li>“It was raining.” → “It was raining so hard that fish started using umbrellas.”</li>
+<li>“I woke up early.” → “I woke up so early that my alarm was still asleep.”</li>
+<li>“I went shopping.” → “I went shopping and accidentally bought a llama.”</li>
+<li>“My phone is old.” → “My phone is so old that it still has a fax machine inside.”</li>
+<li>“I was tired.” → “I was so tired that I fell asleep standing up.”</li>
+<li>“We had a test.” → “We had a test so difficult that even the teacher looked scared.”</li>
+</ol>
+<h3>12.4 Change the perspective</h3>
+<ol>
+<li>“I lost my keys.” → “My keys were lost by me.”</li>
+<li>“My brother broke my phone.” → “My phone was broken by my brother.”</li>
+<li>“The teacher gave us homework.” → “We were given homework by the teacher.”</li>
+<li>“I saw a dog.” → “A dog was seen by me.”</li>
+<li>“She made a cake.” → “A cake was made by her.”</li>
+</ol>
+<h3>12.5 Sentence ladder</h3>
+<ul>
+<li>Student 1: “I went to the cinema.”</li>
+<li>Student 2: “I went to the cinema with my friends.”</li>
+<li>Student 3: “I went to the cinema with my friends last Friday.”</li>
+<li>Student 4: “I went to the cinema with my friends last Friday to watch a comedy.”</li>
+<li>Student 5: “I went to the cinema with my friends last Friday to watch a comedy because we needed to relax.”</li>
+</ul>
+<h2 id="part-13">Part 13 — Exit ticket ideas</h2>
+<h3>13.1 Online exit tickets</h3>
+<ol>
+<li>3–2–1: “Write 3 new words, 2 example sentences, and 1 question you still have.”</li>
+<li>One-word takeaway: “Type one word that describes today’s lesson.”</li>
+<li>Emoji check: “Send an emoji for how confident you feel about today’s grammar.”</li>
+<li>Sentence completion: “Today I learned ___.”</li>
+<li>Mystery word: “Write one word from today’s lesson without saying it. Tomorrow we’ll guess.”</li>
+<li>Rate the lesson: “Rate today’s lesson from 1–10 and give one reason.”</li>
+<li>Teach the teacher: “Explain one thing from today in one sentence, as if I know nothing.”</li>
+<li>Voice note: “Record a 20-second answer using two words from today.”</li>
+<li>Correct the teacher: “I made three mistakes in this sentence. Find and correct them.”</li>
+<li>Future self: “Write one sentence: ‘Next lesson, I want to ___.’”</li>
+</ol>
+<h3>13.2 Offline exit tickets</h3>
+<ol>
+<li>Sticky note: “Write one word you learned and one question you have.”</li>
+<li>Ticket out the door: “Say one sentence using today’s grammar before you leave.”</li>
+<li>Two stars and a wish: “Write two things you did well and one thing to improve.”</li>
+<li>Word wall contribution: “Add one new word to the class word wall.”</li>
+<li>Draw it: “Draw a quick picture that represents today’s topic.”</li>
+<li>Teach a partner: “Tell your partner one thing you learned in 20 seconds.”</li>
+<li>Exit question: “Answer one question on a card before leaving.”</li>
+<li>Rate your confidence: “Show 1–5 with your fingers.”</li>
+<li>One-minute summary: “Summarise today’s topic in no more than 15 words.”</li>
+<li>Prediction: “Write one question you think will be on the next test.”</li>
+</ol>
+<h2 id="part-14">Part 14 — How to engage students in sentence building, speaking skills polishing, and impromptu speaking</h2>
+<h3>14.1 Engaging sentence building</h3>
+<ul>
+<li>Sentence auction: give students a list of sentences, some correct and some incorrect. They “buy” the correct ones with limited points.</li>
+<li>Sentence tennis: one student says a sentence; the next must change one word and say it again.</li>
+<li>Sentence relay: each student adds one word or clause to build a longer sentence.</li>
+<li>Picture prompts: show an image and ask for one sentence; then ask for a second sentence with more detail.</li>
+<li>Two truths, one sentence: students write two true sentences and one false sentence about a topic; classmates guess the false one.</li>
+<li>Emoji sentences: students turn three emojis into one sentence.</li>
+<li>Word limit challenge: “Describe your weekend in exactly 7 words.”</li>
+<li>Grammar casino: students bet points on whether a sentence is grammatically correct.</li>
+<li>Role-play builders: give a situation and a sentence frame; students expand it into a mini-dialogue.</li>
+<li>Sentence surgery: give a boring sentence and ask students to “operate” on it: add an adjective, adverb, time expression, or opinion.</li>
+</ul>
+<h3>14.2 Polishing speaking skills</h3>
+<ul>
+<li>Fluency drills: 60-second topics; question tennis; follow-up chain (“Why?”, “How?”, “What happened next?”); paraphrase challenge; one-minute retell; speed interviews.</li>
+<li>Pronunciation and clarity: shadowing; minimal pairs (ship/sheep, cat/cut, think/sink); stress marks; backwards build-up; read and record.</li>
+<li>Error correction that doesn’t shut students down: delayed correction; reformulation; peer correction; self-correction; praise the attempt.</li>
+</ul>
+<h3>14.3 Developing impromptu speaking</h3>
+<ul>
+<li>Just a Minute: speak for 30–60 seconds on a simple topic without long pauses.</li>
+<li>Lucky dip: students pull a topic from a box or chat and speak for 30 seconds.</li>
+<li>Two-minute debate: give a light opinion; students argue for or against it.</li>
+<li>Picture flash: show an image for 5 seconds; students describe it for 30 seconds.</li>
+<li>Question of the day: one open question; students answer in 20–30 seconds.</li>
+<li>Role-play cards: give a situation and a role; students improvise a short dialogue.</li>
+<li>Story cubes: roll dice or choose random words; students create a 30-second story.</li>
+<li>Devil’s advocate: one student gives an opinion; the other must argue the opposite.</li>
+<li>Hot seat: one student answers rapid-fire questions from the class.</li>
+<li>News anchor: students present a “breaking news” story about a silly topic.</li>
+</ul>
+<h3>14.4 Low-pressure rules</h3>
+<ul>
+<li>Let students choose from 2–3 topics.</li>
+<li>Allow 30 seconds of silent planning before speaking.</li>
+<li>Accept “I think…” and “maybe…” as valid starts.</li>
+<li>Praise communication, not just accuracy.</li>
+<li>Use pairs or small groups before whole-class speaking.</li>
+</ul>
+<h2 id="part-15">Part 15 — Low-prep vocabulary warm-ups</h2>
+<ol>
+<li>Word association: say a word; students respond with the first related word that comes to mind.</li>
+<li>Category rush: give a category; students list as many words as possible in 30 seconds.</li>
+<li>Odd one out: show four words; students identify the odd one and explain why.</li>
+<li>Word ladder: start with one word; each next word must begin with the last letter of the previous one.</li>
+<li>Mystery word: give clues; students guess the word.</li>
+<li>Synonym swap: give a word; students provide a synonym.</li>
+<li>Antonym quickfire: say a word; students say the opposite.</li>
+<li>Collocation hunt: give a word; students find a word that goes with it (e.g., “make” → “a decision”).</li>
+<li>Picture prompt: show an image; students name as many related words as they can.</li>
+<li>Word jackpot: show a definition and four options; students choose the correct word.</li>
+<li>Last man standing: students give a word related to a topic; anyone who repeats or hesitates is out.</li>
+<li>Stop the bus: give a letter and category; students find a word that fits both.</li>
+<li>Act it out: one student acts out a word; others guess it.</li>
+<li>Word bingo: students make a mini bingo grid with words from the lesson; you call definitions.</li>
+<li>Word of the day: give one word; students use it in a sentence, a question, and a mini-story.</li>
+</ol>
+<h2 id="part-16">Part 16 — Impromptu speaking: 6 examples for each category</h2>
+<h3>16.1 Just a Minute (30–60 seconds)</h3>
+<ol>
+<li>My favourite app — describe what you use it for and why you like it.</li>
+<li>A perfect weekend — describe what you would do from morning to night.</li>
+<li>My dream holiday — say where you would go, what you would do, and who you would take.</li>
+<li>A food I love — describe it, say when you eat it, and explain why you like it.</li>
+<li>My favourite subject — explain what you like about it and give one example.</li>
+<li>A skill I want to learn — say what it is, why you want to learn it, and how you would start.</li>
+</ol>
+<h3>16.2 Lucky dip (30 seconds)</h3>
+<ol>
+<li>Rainy days.</li><li>My phone.</li><li>A place I want to visit.</li><li>My best friend.</li><li>A song I like.</li><li>Something I can’t live without.</li>
+</ol>
+<h3>16.3 Two-minute debate</h3>
+<p>The first four motions come from the Hot Takes bank (<strong>Part 3</strong>) — this list holds the other six, so the two sets never overlap.</p>
+<ol>
+<li>Teachers should be replaced by AI.</li>
+<li>Sport should be compulsory at every school.</li>
+<li>Students should choose their own timetable.</li>
+<li>Money spent on space travel is wasted.</li>
+<li>Marks should be private, not read out in class.</li>
+<li>Every student should learn a second foreign language.</li>
+</ol>
+<h3>16.4 Picture flash (5 seconds to see, 30 seconds to describe)</h3>
+<ol>
+<li>A busy city street — describe what you see, hear, and feel.</li>
+<li>A beach at sunset — describe the colours, weather, and activities.</li>
+<li>A classroom — describe the people, objects, and atmosphere.</li>
+<li>A plate of food — describe the meal, its ingredients, and whether you would eat it.</li>
+<li>A person waiting for a bus — guess who they are, where they are going, and how they feel.</li>
+<li>A messy bedroom — describe what you see and guess what happened.</li>
+</ol>
+<h3>16.5 Question of the day (20–30 seconds)</h3>
+<ol>
+<li>What is one thing that always makes you laugh?</li>
+<li>What is your favourite way to relax after school?</li>
+<li>If you could live anywhere, where would you live?</li>
+<li>What is one skill you would like to improve?</li>
+<li>What is the best advice you have ever received?</li>
+<li>If you had one free day with no homework, what would you do?</li>
+</ol>
+<h3>16.6 Role-play cards</h3>
+<ol>
+<li>At a café — one person is a customer; the other is a waiter. Order food and ask for recommendations.</li>
+<li>At the airport — one person is a passenger; the other is a check-in agent. Ask about a flight.</li>
+<li>At school — one person is a student; the other is a teacher. Discuss a missing homework assignment.</li>
+<li>At a shop — one person is a shopper; the other is a shop assistant. Ask about a product and price.</li>
+<li>At a doctor’s — one person is a patient; the other is a doctor. Describe a small health problem.</li>
+<li>At a party — one person is a guest; the other is a host. Introduce yourselves and make small talk.</li>
+</ol>
+<h3>16.7 Story cubes (30-second story)</h3>
+<ol>
+<li>Words: cat, rain, school → “A cat got lost in the rain on the way to school…”</li>
+<li>Words: phone, mountain, secret → “I found a secret message on my phone while hiking in the mountains…”</li>
+<li>Words: pizza, spaceship, teacher → “My teacher ordered pizza from a spaceship…”</li>
+<li>Words: dog, library, magic → “A dog in the library could magically read books…”</li>
+<li>Words: train, midnight, key → “At midnight, I found a key on a train…”</li>
+<li>Words: friend, beach, treasure → “My friend and I found treasure on a beach…”</li>
+</ol>
+<h3>16.8 Devil’s advocate</h3>
+<ol>
+<li>“Homework is useful.” → Argue that homework is not useful.</li>
+<li>“Social media is good for teenagers.” → Argue that social media is bad for teenagers.</li>
+<li>“School uniforms are a good idea.” → Argue that uniforms are a bad idea.</li>
+<li>“Video games are a waste of time.” → Argue that video games are useful.</li>
+<li>“Money is more important than free time.” → Argue that free time is more important than money.</li>
+<li>“Online lessons are better than classroom lessons.” → Argue that classroom lessons are better.</li>
+</ol>
+<h3>16.9 Hot seat</h3>
+<ol>
+<li>Favourite food, colour, subject, hobby, animal.</li>
+<li>Dream job, dream holiday, dream car, dream house.</li>
+<li>Best friend, favourite teacher, favourite film, favourite song.</li>
+<li>Morning routine, weekend routine, study habits, free-time habits.</li>
+<li>A place you want to visit, a person you want to meet, a skill you want to learn.</li>
+<li>A fear, a hope, a goal, a secret talent.</li>
+</ol>
+<h3>16.10 News anchor</h3>
+<ol>
+<li>“Local cat becomes mayor for a day.”</li>
+<li>“Scientists discover pizza that never gets cold.”</li>
+<li>“Teenager wins award for sleeping through an alarm.”</li>
+<li>“School bans homework after students protest.”</li>
+<li>“Dog learns to speak English and asks for more walks.”</li>
+<li>“New app lets students skip school—but only on Fridays.”</li>
+</ol>
+<p>Quick teacher tips: model first; use timers; pair before whole class; accept imperfect English; praise effort; keep it playful.</p>
+<h2 id="part-17">Part 17 — Special plan: reluctant, silent 15–16-year-old boy</h2>
+<p>The earlier open topics are too personal for a reluctant 15–16-year-old who gives one-word answers. The best approach is game-like, competitive, choice-based, and very low-effort at first. He should be able to participate with one word, then be gently pushed to add a second and third word only when he is ready.</p>
+<h3>17.1 What works better</h3>
+<ul>
+<li>Make it a game, not a conversation: points, timers, guessing, winning.</li>
+<li>Use closed questions first: A/B choices, true/false, “which one?”</li>
+<li>Use topics he cares about: games, football, cars, memes, YouTube, tech, money, school annoyances.</li>
+<li>Let him answer in chat first.</li>
+<li>Ask for one upgrade, not a speech: “Pizza” → “Pizza because…” → “Pizza because it’s cheap and tasty.”</li>
+<li>Don’t reward silence with attention: move on quickly, keep the pace fast, give him a small, clear job.</li>
+</ul>
+<h3>17.2 Better lucky-dip topics</h3>
+<ol>
+<li>Football / sport — “Name a football team.” / “Who is better: Messi or Ronaldo?”</li>
+<li>Games — “Name a game you play.” / “PC or console?”</li>
+<li>Cars — “Name a car brand.” / “Fastest car you know?”</li>
+<li>Money — “What would you buy with 1 million rubles?”</li>
+<li>School — “Best or worst subject?” / “Homework: yes or no?”</li>
+<li>Tech — “iPhone or Android?” / “Best game console?”</li>
+</ol>
+<h3>17.3 Better Just a Minute topics</h3>
+<ol>
+<li>The best football team — “Say why in one sentence.”</li>
+<li>The worst school rule — “Name it and say why.”</li>
+<li>The best game — “Name it and give one reason.”</li>
+<li>The best car — “Name it and say why.”</li>
+<li>The best food — “Name it and compare it to another food.”</li>
+<li>The worst app — “Name it and say why it’s annoying.”</li>
+</ol>
+<h3>17.4 Better two-minute debates</h3>
+<ol>
+<li>Messi vs. Ronaldo.</li><li>PC vs. console.</li><li>iPhone vs. Android.</li><li>Homework: useful or useless?</li><li>School uniforms: good or bad?</li><li>Video games: waste of time or useful skill?</li>
+</ol>
+<h3>17.5 Better picture-flash prompts</h3>
+<ol>
+<li>A football stadium — “Name three things you see.”</li>
+<li>A sports car — “Name the brand, colour, and one feature.”</li>
+<li>A gaming setup — “Name three items.”</li>
+<li>A school classroom — “Name three things that are wrong or funny.”</li>
+<li>A plate of food — “Name the food and say if you’d eat it.”</li>
+<li>A phone screen — “Name three apps you see.”</li>
+</ol>
+<h3>17.6 Better question-of-the-day prompts</h3>
+<ol>
+<li>“Messi or Ronaldo?”</li><li>“PC or console?”</li><li>“iPhone or Android?”</li><li>“Homework: yes or no?”</li><li>“School: useful or boring?”</li><li>“Money or free time?”</li>
+</ol>
+<h3>17.7 Better role-play cards</h3>
+<ol>
+<li>At a game shop — customer asks about a game; assistant recommends one.</li>
+<li>At a phone shop — customer asks about a phone; assistant gives options.</li>
+<li>At a football match — fan asks about tickets; seller gives info.</li>
+<li>At a car showroom — customer asks about a car; salesperson describes it.</li>
+<li>At a café — customer orders food; waiter recommends.</li>
+<li>At a tech store — customer asks about a laptop; assistant compares two models.</li>
+</ol>
+<h3>17.8 Better story-cube words</h3>
+<ol>
+<li>football, rain, goal</li><li>car, police, chase</li><li>game, boss, cheat</li><li>phone, battery, 1%</li><li>school, fire alarm, pizza</li><li>money, shop, mistake</li>
+</ol>
+<h3>17.9 Better devil’s advocate topics</h3>
+<ol>
+<li>“Messi is better than Ronaldo.” → Argue the opposite.</li>
+<li>“PC is better than console.” → Argue the opposite.</li>
+<li>“Homework is useful.” → Argue it is useless.</li>
+<li>“School uniforms are good.” → Argue they are bad.</li>
+<li>“Video games are a waste of time.” → Argue they are useful.</li>
+<li>“Money is more important than free time.” → Argue free time is more important.</li>
+</ol>
+<h3>17.10 Better hot-seat questions</h3>
+<ol>
+<li>“Football or basketball?”</li><li>“PC or console?”</li><li>“iPhone or Android?”</li><li>“Pizza or burger?”</li><li>“Morning or night?”</li><li>“Money or free time?”</li>
+</ol>
+<h3>17.11 Better news-anchor topics</h3>
+<ol>
+<li>“Local football team signs a dog as a striker.”</li>
+<li>“Scientists invent a phone that never runs out of battery.”</li>
+<li>“School bans homework after student protest.”</li>
+<li>“New game lets players skip school—but only on Fridays.”</li>
+<li>“Car that runs on pizza invented.”</li>
+<li>“Teenager wins prize for sleeping through an alarm.”</li>
+</ol>
+<h3>17.12 How to handle him</h3>
+<ul>
+<li>Start with a game, not a question: “Quick quiz: Messi or Ronaldo?”</li>
+<li>Use a timer: “You have 10 seconds to answer.”</li>
+<li>Give him a role: “You are the judge. Who wins?”</li>
+<li>Use points: “Correct answer = 1 point.”</li>
+<li>Use chat first: “Type A or B.”</li>
+<li>Ask for one upgrade: “Good. Now add ‘because…’”</li>
+<li>Don’t push for more: if he gives one word, accept it, then move on.</li>
+<li>Use humour: silly or exaggerated topics lower resistance.</li>
+<li>Give him control: let him choose the topic or the side.</li>
+<li>Keep it short: 30 seconds is enough.</li>
+</ul>
+<h3>17.13 A simple 5-minute plan for him</h3>
+<ol>
+<li>0:00–1:00: Quick quiz or A/B choice in chat.</li>
+<li>1:00–2:00: He gives one word or short phrase.</li>
+<li>2:00–3:00: You ask for one upgrade: “because…”</li>
+<li>3:00–4:00: He says one full sentence.</li>
+<li>4:00–5:00: You praise the effort and move on.</li>
+</ol>
+<p>The key is: make it feel like a game, not an interview. Start with one word, then build slowly. Don’t ask for a speech until he is ready.</p>
+<h2 id="part-18">Part 18 — Two-word games for him</h2>
+<p>All eight games need no preparation, last 60–90 seconds each, and score with the normal point rules (one word = 1 point, word + reason = 2). They replace what used to be three overlapping lists.</p>
+<ol>
+<li><strong>Word tennis</strong> — you say a word; he replies with a related word. “Football” → “Goal”; “Phone” → “Battery”; “Pizza” → “Cheese”.</li>
+<li><strong>Two-word chain</strong> — he turns your word into a fixed phrase. “Football” → “Goal keeper”; “Phone” → “Battery life”; “Pizza” → “Cheese crust”.</li>
+<li><strong>Category rush</strong> — give a category; he types two words from it in 10 seconds. “Football” → “Goal, referee”; “Phone” → “Battery, charger”; “Pizza” → “Cheese, tomato”.</li>
+<li><strong>Opposite pair</strong> — you say a word; he gives the opposite plus one more word. “Hot” → “Cold weather”; “Fast” → “Slow car”; “Happy” → “Sad face”.</li>
+<li><strong>Word association</strong> — the first word that comes to mind. “School” → “Homework”; “Weekend” → “Sleep”; “Money” → “Shopping”.</li>
+<li><strong>Two-word opinion</strong> — give a topic; he gives a two-word opinion. “Homework” → “Homework boring.”; “School” → “School useful.”; “Games” → “Games fun.”</li>
+<li><strong>Two-word comparison</strong> — give two options; he picks one and adds one word. “Messi or Ronaldo?” → “Messi skill.”; “PC or console?” → “Console games.”; “iPhone or Android?” → “Android cheap.”</li>
+<li><strong>Two-word snapshot</strong> — name a thing; he describes it in two words. “Phone” → “Phone broken.”; “Rain” → “Heavy rain.”; “Pizza” → “Pizza cold.”</li>
+</ol>
+<p>Scoring: a bare word is 1 point; the phrase or the reason makes it 2. Never ask for a third word in the same round.</p>
+<h2 id="part-19">Part 19 — How to get him to type two words instead of one</h2>
+<p>Use the “+1 rule”: after a one-word answer, ask for exactly one more word.</p>
+<div class="tw"><table>
+<thead><tr><th>Student says</th><th>Teacher prompt</th><th>Target response</th></tr></thead>
+<tr><td>Pizza.</td><td>Pizza because…?</td><td>Pizza because tasty.</td></tr>
+<tr><td>Yes.</td><td>Yes, because…?</td><td>Yes, because I like it.</td></tr>
+<tr><td>Football.</td><td>Football with…?</td><td>Football with friends.</td></tr>
+<tr><td>Tired.</td><td>Tired because…?</td><td>Tired because late.</td></tr>
+<tr><td>I don’t know.</td><td>Maybe A or B?</td><td>Maybe A.</td></tr>
+<tr><td>Good.</td><td>Good for who? Why?</td><td>Good for students because…</td></tr>
+</table></div>
+<h3>19.1 The phrases themselves</h3>
+<p>The eight upgrade phrases and how to use them are in <strong>Part 24</strong> — this part is the table, that part is the phrase bank, so the two are never both in front of you.</p>
+<h3>19.2 Why this table works</h3>
+<ul>
+<li>Every prompt ends with “?” and a fragment he can copy — no open “tell me more”.</li>
+<li>The prompt always asks for <em>one</em> thing (a reason, a person, a place), never two.</li>
+<li>“I don’t know” is routed to a choice, not to an explanation.</li>
+</ul>
+<h2 id="part-20">Part 20 — A or B quick-fire chat questions</h2>
+<p>Post these in chat. Student types A or B only—no explanation needed at first.</p>
+<ol>
+<li>A: Messi / B: Ronaldo</li><li>A: PC / B: Console</li><li>A: iPhone / B: Android</li><li>A: Pizza / B: Burger</li><li>A: Morning / B: Night</li><li>A: Money / B: Free time</li><li>A: Football / B: Basketball</li><li>A: Summer / B: Winter</li><li>A: School / B: Home</li><li>A: Games / B: Films</li><li>A: Car / B: Bike</li><li>A: Coffee / B: Tea</li><li>A: City / B: Countryside</li><li>A: Books / B: Videos</li><li>A: Cats / B: Dogs</li><li>A: Beach / B: Mountains</li><li>A: Fast food / B: Home food</li><li>A: Music / B: Podcasts</li><li>A: Online shopping / B: In-person shopping</li><li>A: Early bird / B: Night owl</li><li>A: Tea / B: Coffee</li><li>A: Bus / B: Walk</li><li>A: Winter / B: Summer</li><li>A: School uniform / B: No uniform</li><li>A: Homework / B: No homework</li><li>A: Online lessons / B: Classroom lessons</li><li>A: Video games / B: Board games</li><li>A: Social media / B: No social media</li><li>A: Money / B: Fame</li><li>A: Sleep / B: Free time</li>
+</ol>
+<h2 id="part-21">Part 21 — Point game format</h2>
+<h3>21.1 Point system</h3>
+<ul>
+<li><strong>1 point</strong> = a one-word answer (“Messi.”)</li>
+<li><strong>2 points</strong> = the answer plus a reason (“Messi — skill.” / “Pizza — tasty.”) — this <em>replaces</em> the 1 point, it does not add to it</li>
+<li><strong>3 points</strong> = a full sentence (“I choose Messi because he is skilful.”)</li>
+<li><strong>Bonus point</strong> = a funny or creative answer (the only way to score extra)</li>
+<li><strong>No penalties.</strong> If there is no answer after 10 seconds, move on and award nothing for that round — nothing is ever deducted</li>
+</ul>
+<div class="tip"><strong>One rule, one place.</strong> This is the only scoring scheme in the toolkit; every script and scoreboard later in the document uses it, so you never have to re-explain it. One question is worth at most 2 points (3 for a full sentence) — the reason <em>upgrades</em> the answer, it is not added on top.</div>
+<h3>21.2 How to run it</h3>
+<ol>
+<li>Set the rule: “One word = 1 point. Add the reason = 2 points. Full sentence = 3 points.”</li>
+<li>Ask a quick question: “Messi or Ronaldo?”</li>
+<li>Student answers: “Messi.”</li>
+<li>You say: “Good—1 point. Now add one word.”</li>
+<li>Student adds: “Messi — skill.”</li>
+<li>You say: “Nice—2 points.”</li>
+<li>Move on quickly. Don’t dwell on mistakes.</li>
+</ol>
+<h3>21.3 Ways to keep it feeling like a game (without penalties)</h3>
+<ul>
+<li>Bonus point for a funny or creative answer — the only way to gain extra.</li>
+<li>A real attempt always earns at least 1 point, even if the answer is wrong or off-topic; nothing is ever taken away.</li>
+<li>Team points if working in pairs or groups.</li>
+<li>Prize at the end: the points decide who chooses the next topic or game (see Part 44).</li>
+<li>In a 1-to-1 lesson there is no “skip a turn” — just move to the next question.</li>
+</ul>
+<h2 id="part-22">Part 22 — How to use the point system with him</h2>
+<p>The point rules and the running order are in <strong>Part 21</strong> and are not repeated here — this part only covers how to <em>show</em> the score.</p>
+<h3>22.1 Keep score visibly</h3>
+<ul><li>Use a simple tally on screen or in chat.</li><li>“You: 4 points.”</li><li>“Goal: 5 points.”</li><li>“1 to go.”</li></ul>
+<h2 id="part-23">Part 23 — Script to start the next lesson</h2>
+<div class="script">
+Teacher: “Quick game today. One word = 1 point. Add the reason = 2 points. Full sentence = 3 points. Ready?”
+Student: “Yes.”
+Teacher: “First question: Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: “A.”
+Teacher: “Good—1 point. Now add one word: ‘Messi because…’ You have 10 seconds.”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. Next: PC or console? Type A or B. You have 10 seconds.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’ You have 10 seconds.”
+Student: “Console because games.”
+Teacher: “Nice—2 points. Last one: homework—yes or no?”
+Student: “No.”
+Teacher: “Good—1 point. Add one word: ‘No because…’”
+Student: “No because boring.”
+Teacher: “Nice—2 points. You earned 6 points today. Well done.”
+</div>
+<h2 id="part-24">Part 24 — Upgrade phrases: getting one more word</h2>
+<p>The full upgrade table — what he says, what you ask, what you are aiming for — is in <strong>Part 9</strong>. This page is the phrase bank, so you can keep it beside you during the lesson instead of scrolling.</p>
+<h3>24.1 The eight phrases</h3>
+<ul>
+<li>“Good. Now add one word.”</li><li>“Give me two words.”</li><li>“Add ‘because…’”</li><li>“Add ‘with…’”</li><li>“Add ‘and…’”</li><li>“Make it two words.”</li><li>“One more word.”</li><li>“Upgrade it.”</li>
+</ul>
+<h3>24.2 How to use them</h3>
+<ul>
+<li>Choose <em>one</em> phrase for the whole lesson and use only that one — one consistent phrase feels like a rule, a rotating set feels like nagging.</li>
+<li>Say it as an instruction, not a question: “Add one word”, not “Can you add a bit more?”</li>
+<li>If he adds the word, award the upgrade (2 points) and move on at once — do not ask for a third word.</li>
+<li>If he does not, end the round without comment and try again two questions later.</li>
+</ul>
+<h2 id="part-25">Part 25 — Handling silent refusal</h2>
+<h3>25.1 What to do</h3>
+<ol>
+<li>Wait 5–10 seconds. Give him time to think.</li>
+<li>Offer a choice: “A or B?”</li>
+<li>Use chat: “You can type it.”</li>
+<li>Give a sentence frame: “You can say: ‘I choose ___ because ___.’”</li>
+<li>Accept one word: “Good—one word is enough for now.”</li>
+<li>Move on. Don’t dwell on silence.</li>
+<li>Try again later. Come back to it after a game or a different activity.</li>
+<li>Praise any effort: “Nice—one word counts.”</li>
+</ol>
+<p id="what-not-to-do-25">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>25.2 Example</h3>
+<div class="script">
+Teacher: “Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: [no answer]
+Teacher: “Time’s up—next question.”
+Student: [silent]
+Teacher: “Okay—next one. PC or console? Type A or B.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’”
+Student: “Console because games.”
+Teacher: “Nice—2 points. You’re back in the game.”
+</div>
+<h2 id="part-26">Part 26 — Script for the end of the lesson</h2>
+<div class="script">
+Teacher: “Okay, last question. Messi or Ronaldo?”
+Student: “Messi.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. You earned 6 points today.”
+Student: “Okay.”
+Teacher: “Well done. You gave one-word answers at first, then you added reasons. That’s progress.”
+Student: “Thanks.”
+Teacher: “Next time, we’ll do another quick game. Same rules: one word = 1 point, word + reason = 2 points, full sentence = 3 points.”
+Student: “Okay.”
+Teacher: “See you next time. Good job today.”
+Student: “Bye.”
+</div>
+<h2 id="part-27">Part 27 — Using a timer with him</h2>
+<ol>
+<li>Set the timer: “You have 10 seconds.”</li>
+<li>Ask a quick question: “Messi or Ronaldo? Type A or B.”</li>
+<li>Start the timer.</li>
+<li>Wait for the answer.</li>
+<li>If he answers: “Good—1 point.”</li>
+<li>If he doesn’t: “Time’s up—next question.”</li>
+</ol>
+<h3>27.1 Timer tips</h3>
+<ul>
+<li>Use 10 seconds for A/B questions.</li>
+<li>Use 20 seconds for an answer plus a reason.</li>
+<li>Use 30 seconds for a full sentence.</li>
+<li>Don’t wait too long. Move on quickly if there’s no answer.</li>
+<li>Make it visible. Use a countdown on screen or in chat.</li>
+<li>Keep it light. “No pressure—just pick one.”</li>
+</ul>
+<h2 id="part-28">Part 28 — Tracking his score visually</h2>
+<div class="tw"><table>
+<thead><tr><th>Scoreboard</th><th>Points</th></tr></thead>
+<tr><td>Him</td><td>4</td></tr>
+<tr><td>Goal for this lesson</td><td>5</td></tr>
+<tr><td>Still needed</td><td>1</td></tr>
+</table></div>
+<p>Score him against a <em>goal</em>, not against yourself: he never needs to “beat the teacher”, and you never have to invent points for yourself.</p>
+<ul>
+<li>Add each point to the board immediately — a point he has to remember is a point that does not motivate.</li>
+<li>Show the goal, not just the score: “4 of 5 — 1 to go.”</li>
+</ul>
+<h3>28.1 End-of-lesson reward</h3>
+<ul>
+<li>“You earned 6 points today.”</li>
+<li>“You reached your goal — you can choose the next game.”</li>
+<li>“Only 1 point short of the goal — nice effort.”</li>
+<li>“Nice effort—see you next time.”</li>
+</ul>
+<h2 id="part-29">Part 29 — Extremely brief warm-ups for a 45-min class</h2>
+<p>For a 45-minute class, keep warm-ups to 2–3 minutes max. Use one quick game, not a long activity.</p>
+<h3>29.1 2-minute warm-up plan</h3>
+<div class="tw"><table>
+<thead><tr><th>Time</th><th>Step</th><th>Teacher script</th><th>Student task</th></tr></thead>
+<tr><td>0:00–0:30</td><td>Set the task</td><td>“Quick game. One word = 1 point. Add the reason = 2 points.”</td><td>Get ready</td></tr>
+<tr><td>0:30–1:00</td><td>A/B question</td><td>“Messi or Ronaldo? Type A or B.”</td><td>Type A or B</td></tr>
+<tr><td>1:00–1:30</td><td>+1 rule</td><td>“Good—1 point. Add one word: ‘Messi because…’”</td><td>Add one word</td></tr>
+<tr><td>1:30–2:00</td><td>Score update</td><td>“Nice—2 points. Next question.”</td><td>Move on</td></tr>
+</table></div>
+<h3>29.2 3-minute warm-up plan</h3>
+<div class="tw"><table>
+<thead><tr><th>Time</th><th>Step</th><th>Teacher script</th><th>Student task</th></tr></thead>
+<tr><td>0:00–0:30</td><td>Set the task</td><td>“Quick game. One word = 1 point. Add the reason = 2 points. Full sentence = 3 points.”</td><td>Get ready</td></tr>
+<tr><td>0:30–1:00</td><td>A/B question</td><td>“Messi or Ronaldo? Type A or B.”</td><td>Type A or B</td></tr>
+<tr><td>1:00–1:30</td><td>+1 rule</td><td>“Good—1 point. Add one word: ‘Messi because…’”</td><td>Add one word</td></tr>
+<tr><td>1:30–2:00</td><td>Score update</td><td>“Nice—2 points. Next question.”</td><td>Move on</td></tr>
+<tr><td>2:00–2:30</td><td>Second A/B question</td><td>“PC or console? Type A or B.”</td><td>Type A or B</td></tr>
+<tr><td>2:30–3:00</td><td>+1 rule</td><td>“Good—1 point. Add one word: ‘Console because…’”</td><td>Add one word</td></tr>
+</table></div>
+<h2 id="part-30">Part 30 — Script for our first 2 minutes</h2>
+<div class="script">
+Teacher: “Quick game today. One word = 1 point. Add the reason = 2 points. Ready?”
+Student: “Yes.”
+Teacher: “First question: Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: “A.”
+Teacher: “Good—1 point. Now add one word: ‘Messi because…’ You have 10 seconds.”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. Next question: PC or console? Type A or B. You have 10 seconds.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’ You have 10 seconds.”
+Student: “Console because games.”
+Teacher: “Nice—2 points. You earned 4 points in 2 minutes. Well done.”
+</div>
+<h2 id="part-31">Part 31 — What to do when the timer runs out</h2>
+<h3>31.1 If he gives no answer</h3>
+<ol><li>Say: “Time’s up—next question.”</li><li>Don’t repeat the question.</li><li>Don’t show frustration.</li><li>Move to the next A/B choice.</li><li>Try again later.</li></ol>
+<h3>31.2 If he gives one word</h3>
+<ol><li>Say: “Good—1 point.”</li><li>Ask for one more word: “Add ‘because…’”</li><li>Give 10 more seconds.</li><li>If he adds it: “Nice—2 points.”</li><li>If he doesn’t: “Time’s up—next question.”</li></ol>
+<h3>31.3 If he gives two words</h3>
+<ol><li>Say: “Nice—2 points.”</li><li>Move on quickly.</li><li>Don’t ask for more.</li><li>Keep the pace fast.</li></ol>
+<h2 id="part-32">Part 32 — 3 ultra-short warm-up templates</h2>
+<h3>32.1 Template 1: A/B + 1 word</h3>
+<ol><li>Ask: “Messi or Ronaldo? Type A or B.”</li><li>Wait 10 seconds.</li><li>If he answers: “Good—1 point. Add one word: ‘Messi because…’”</li><li>Wait 10 seconds.</li><li>If he adds it: “Nice—2 points.”</li><li>Move on.</li></ol>
+<h3>32.2 Template 2: Two-word chain</h3>
+<ol><li>Say: “Football. Give me two words.”</li><li>Wait 10 seconds.</li><li>If he answers: “Goal keeper.”</li><li>Say: “Nice—2 points.”</li><li>Move on.</li></ol>
+<h3>32.3 Template 3: Opposite pair</h3>
+<ol><li>Say: “Hot. Give me the opposite plus one word.”</li><li>Wait 10 seconds.</li><li>If he answers: “Cold weather.”</li><li>Say: “Nice—2 points.”</li><li>Move on.</li></ol>
+<h2 id="part-33">Part 33 — Scoreboard in chat</h2>
+<p>Keep one three-line block in the chat and update it after each answer, so he can see where he stands without you narrating it. For what to say out loud at the end, see <strong>Part 28</strong>.</p>
+<div class="script">
+You: 4 points
+Goal: 5 points
+To go: 1 point
+</div>
+<ul>
+<li>Keep the block in the same place every time — a scoreboard that moves is one he stops reading.</li>
+<li>Change one number at a time and say the total once: “You: 6 points. Goal reached.”</li>
+<li>Never show a negative number: if the goal is out of reach, it simply stays “to go” until he earns it.</li>
+</ul>
+<h2 id="part-34">Part 34 — Next phase after warm-up</h2>
+<p>After the 2–3 minute warm-up, move straight into the main lesson. Don’t summarise the game — a summary is what makes the warm-up feel like a separate event instead of the first step of the lesson.</p>
+<h3>34.1 Transition script</h3>
+<div class="script">
+Teacher: “Nice—4 points in 2 minutes. Now let’s use those words in today’s lesson.”
+Student: “Okay.”
+Teacher: “Today we’re talking about football and money — same kind of topics.”
+Student: “Okay.”
+Teacher: “First task: read this short text and find one word that means ‘good at something’.”
+Student: “Okay.”
+</div>
+<h3>34.2 Keep it short</h3>
+<ul>
+<li>Start at the energy level you finished the game with — the lesson should not feel like it is restarting.</li>
+<li>Give one clear task: “Read this / answer this / choose one.”</li>
+<li>Reuse the timer: “You have 2 minutes.”</li>
+<li>Keep the same low bar: “One sentence is enough.”</li>
+</ul>
+<h2 id="part-35">Part 35 — How to transition from games to work</h2>
+<h3>35.1 Use a bridge phrase</h3>
+<ul>
+<li>“Nice—now let’s use those words.”</li>
+<li>“Good—same idea, new task.”</li>
+<li>“You chose A—let’s see why.”</li>
+<li>“That connects to today’s topic.”</li>
+<li>“Let’s build on that.”</li>
+</ul>
+<h3>35.2 Keep the same format</h3>
+<ul>
+<li>Same points system: “One word = 1 point. Add the reason = 2 points.”</li>
+<li>Same timer: “You have 30 seconds.”</li>
+<li>Same chat-first approach: “Type it first.”</li>
+<li>Same +1 rule: “Add one word.”</li>
+<li>Same low-pressure tone: “One sentence is enough.”</li>
+</ul>
+<h3>35.3 Example transition</h3>
+<div class="script">
+Teacher: “You said ‘Messi — skill.’ Nice—2 points.”
+Student: “Okay.”
+Teacher: “Now let’s use that idea. Read this short text about football.”
+Student: “Okay.”
+Teacher: “Find one word that means ‘good at something.’”
+Student: “Skill.”
+Teacher: “Good—1 point. Now use it in a sentence.”
+Student: “Messi has skill.”
+Teacher: “Nice—2 points. You’re doing great.”
+</div>
+<h2 id="part-36">Part 36 — Handling zero points</h2>
+<p>If he earns zero points, don’t make it a big deal. Keep it light and move on.</p>
+<h3>36.1 What to say</h3>
+<ul><li>“No points this round—next one.”</li><li>“Okay—next question.”</li><li>“Let’s try another one.”</li><li>“No pressure—just pick one.”</li><li>“We’ll get points on the next one.”</li></ul>
+<p id="what-not-to-do-36">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>36.2 Reset the game</h3>
+<ul><li>Start a new round: “New game—same rules.”</li><li>Give an easier question: “A or B?”</li><li>Use a topic he likes: “Games, football, cars, tech.”</li><li>Give him a role: “You are the judge.”</li><li>Use humour: “No pressure—just pick one.”</li></ul>
+<p>For what to do when he is silent <em>within</em> a round, see the script in <strong>Part 25</strong>. The script below is the different case: the round has already ended with nothing scored, and you are restarting on fresher ground.</p>
+<h3>36.3 Example: a round that ends on zero</h3>
+<div class="script">
+Teacher: “That round: 0 points. No problem — new round, same rules.”
+Student: “Okay.”
+Teacher: “Easier one. Football or basketball? Type A or B.”
+Student: “A.”
+Teacher: “Good—1 point. That’s a fresh start. Next: Real or Barcelona?”
+Student: “Real.”
+Teacher: “Nice—1 point. Two points already, and this round is going better.”
+</div>
+<h2 id="part-37">Part 37 — Wrapping up the class</h2>
+<h3>37.1 Wrap-up script</h3>
+<p>Use the closing script in <strong>Part 26</strong> (it already ends with the score, the one-sentence recap and the sign-off). This part only adds what to do differently when you are short of time.</p>
+<h3>37.2 Keep it short</h3>
+<ul><li>Don’t recap everything. Just highlight one win.</li><li>Use the same points system: “You earned 6 points today.”</li><li>Give a small reward: “You can choose the next game.”</li><li>Keep it positive: “Nice effort—see you next time.”</li><li>End on time. Don’t run over.</li></ul>
+<h2 id="part-38">Part 38 — Wrap-up script for chat</h2>
+<div class="script">
+Teacher: Last question: Messi or Ronaldo? Type A or B.
+Student: A
+Teacher: Good—1 point. Add one word: “Messi because…”
+Student: Messi — skill.
+Teacher: Nice—2 points. You earned 6 points today.
+Student: Okay
+Teacher: Well done. You gave one-word answers at first, then you added reasons. That’s progress.
+Student: Thanks
+Teacher: Next time, we’ll do another quick game. Same rules: one word = 1 point, word + reason = 2 points, full sentence = 3 points.
+Student: Okay
+Teacher: See you next time. Good job today.
+Student: Bye
+</div>
+<h3>38.1 Handling zero points at the end</h3>
+<ul><li>“No points this round—next time.”</li><li>“Okay—next lesson.”</li><li>“Let’s try again next time.”</li><li>“No pressure—just pick one.”</li><li>“We’ll get points next time.”</li></ul>
+<p>When there are no points, the same rules apply as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>38.2 Example: zero points</h3>
+<div class="script">
+Teacher: Last question: Messi or Ronaldo? Type A or B.
+Student: [no answer]
+Teacher: Time’s up—next lesson.
+Student: [silent]
+Teacher: No points this round—next time.
+Student: [silent]
+Teacher: See you next time. Good job today.
+Student: Bye
+</div>
+<h3>38.3 1-sentence recap template</h3>
+<ul>
+<li>“Today you gave one-word answers and added reasons. That’s progress.”</li>
+<li>“Today you earned 6 points and added reasons. Nice work.”</li>
+<li>“Today you chose A/B and added one word. Good effort.”</li>
+<li>“Today you stayed in the game and gave short answers. Well done.”</li>
+<li>“Today you gave one-word answers, then added ‘because…’ That’s progress.”</li>
+<li>“Today you earned points and stayed engaged. Nice job.”</li>
+</ul>
+<h3>38.4 Close with final score</h3>
+<div class="script">
+Final score:
+You: 6 points
+Goal: 5 points
+Goal reached: yes
+</div>
+<ul><li>After each answer: “Good—1 point.”</li><li>Update the chat: “You: 6 points.”</li><li>Show the goal: “Goal: 5 points — reached.”</li><li>Keep it simple. Don’t over-explain.</li><li>Use a tally: “You: 6 points. Goal: 5.”</li></ul>
+<h3>38.5 Sign-off line for him</h3>
+<ul><li>“See you next time. Good job today.”</li><li>“Nice work today. See you next time.”</li><li>“Good effort. See you next time.”</li><li>“You did well. See you next time.”</li><li>“Keep it up. See you next time.”</li><li>“Nice job. See you next time.”</li></ul>
+<h2 id="part-39">Part 39 — How to start the next class</h2>
+<h3>39.1 Opening script</h3>
+<div class="script">
+Teacher: “Quick game today. Same rules: one word = 1 point, word + reason = 2 points, full sentence = 3 points. Ready?”
+Student: “Yes.”
+Teacher: “First question: Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: “A.”
+Teacher: “Good—1 point. Now add one word: ‘Messi because…’ You have 10 seconds.”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. Next question: PC or console? Type A or B. You have 10 seconds.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’ You have 10 seconds.”
+Student: “Console because games.”
+Teacher: “Nice—2 points. You earned 4 points in 2 minutes. Well done.”
+</div>
+<h3>39.2 Keep it short</h3>
+<ul><li>Don’t <em>summarise</em> last class — open with the game and let the game do the recall.</li><li>Use the same energy. Keep the pace fast.</li><li>Give a clear task: “Read this / answer this / choose one.”</li><li>Use a timer again: “You have 2 minutes.”</li><li>Keep the bar at one sentence, exactly as in the warm-up.</li></ul>
+<h2 id="part-40">Part 40 — Follow-up message template</h2>
+<div class="script">
+Hi [Name], nice work today. You earned 6 points and added reasons to your answers. That’s progress. See you next time!
+</div>
+<h3>40.1 Variations</h3>
+<ul>
+<li>“Hi [Name], you did well today. You earned 6 points and stayed engaged. See you next time!”</li>
+<li>“Hi [Name], good effort today. You gave one-word answers, then added ‘because…’ Nice job. See you next time!”</li>
+<li>“Hi [Name], you earned 6 points and chose A/B quickly. Well done. See you next time!”</li>
+<li>“Hi [Name], you stayed in the game and gave short answers. That’s progress. See you next time!”</li>
+<li>“Hi [Name], you earned points and added reasons. Keep it up. See you next time!”</li>
+</ul>
+<h2 id="part-41">Part 41 — How to handle him leaving early</h2>
+<h3>41.1 What to say</h3>
+<ul><li>“Okay, see you next time.”</li><li>“No problem—good job today.”</li><li>“You did well. See you next time.”</li><li>“Thanks for coming. See you next time.”</li><li>“Nice effort. See you next time.”</li></ul>
+<p id="what-not-to-do-41">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>41.2 Example: early leaving</h3>
+<div class="script">
+Teacher: “Okay, last question. Messi or Ronaldo?”
+Student: “Messi.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. You earned 6 points today.”
+Student: “I have to go.”
+Teacher: “No problem—good job today. See you next time.”
+Student: “Bye.”
+</div>
+<h2 id="part-42">Part 42 — Quick review game script</h2>
+<div class="script">
+Teacher: “Quick review game. One word = 1 point. Add the reason = 2 points. Ready?”
+Student: “Yes.”
+Teacher: “First question: What did we talk about last time?”
+Student: “Football.”
+Teacher: “Good—1 point. Add one word: ‘Football because…’”
+Student: “Football because fun.”
+Teacher: “Nice—2 points. Next question: Name one word from last lesson.”
+Student: “Skill.”
+Teacher: “Good—1 point. Use it in a sentence.”
+Student: “Messi has skill.”
+Teacher: “Nice—2 points. A full sentence, so that one is 5 points all together. You earned 5 points. Well done.”
+</div>
+<h3>42.1 Keep it short</h3>
+<ul><li>Use 2–3 questions.</li><li>Use a timer: “You have 10 seconds.”</li><li>Use points: “One word = 1 point. Add the reason = 2 points.”</li><li>Accept one word first — the upgrade is the whole game, so never reject a one-word answer.</li><li>Keep it low-pressure: “One sentence is enough.”</li></ul>
+<h2 id="part-43">Part 43 — How to handle him saying “I don’t know”</h2>
+<h3>43.1 What to say</h3>
+<ul><li>“No problem—pick A or B.”</li><li>“Maybe A or B?”</li><li>“Just guess.”</li><li>“One word is enough.”</li><li>“Try this one instead.”</li><li>“We’ll come back to it.”</li></ul>
+<p id="what-not-to-do-43">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>43.2 Example</h3>
+<div class="script">
+Teacher: “Messi or Ronaldo? Type A or B.”
+Student: “I don’t know.”
+Teacher: “No problem—just pick one. A or B?”
+Student: “A.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points.”
+</div>
+<h2 id="part-44">Part 44 — Reward system idea for next time</h2>
+<h3>44.1 Point-based reward</h3>
+<ul><li>5 points = choose the next game</li><li>10 points = choose the next topic</li><li>15 points = choose a 5-minute game at the end</li><li>20 points = choose a song or video for the next class</li></ul>
+<h3>44.2 How to run it</h3>
+<ol>
+<li>Set the goal: “Get 5 points today and you choose the next game.”</li>
+<li>Track points visibly. Use a scoreboard in chat.</li>
+<li>Give the reward at the end: “You earned 6 points—you choose the next game.”</li>
+<li>Make it achievable. Start with a low goal.</li>
+</ol>
+<h3>44.3 Example</h3>
+<div class="script">
+Teacher: “Get 5 points today and you choose the next game.”
+Student: “Okay.”
+Teacher: “Messi or Ronaldo? Type A or B.”
+Student: “A.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. That’s 4 points — 1 more and you choose the next game.”
+Student: “Okay.”
+Teacher: “Next question: PC or console? Type A or B.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’”
+Student: “Console because games.”
+Teacher: “Nice—2 points. You earned 6 points. You choose the next game.”
+</div>
+<h2 id="part-45">Part 45 — How to adapt if he is quiet today</h2>
+<h3>45.1 What to do</h3>
+<ol>
+<li>Use A/B questions only. No open questions.</li>
+<li>Use chat only. No speaking required.</li>
+<li>Use one-word answers. Don’t ask for more.</li>
+<li>Use a timer: “You have 10 seconds.”</li>
+<li>Give him a role: “You are the judge.”</li>
+<li>Use humour: “No pressure—just pick one.”</li>
+<li>Keep it short. 1–2 minutes max.</li>
+<li>Move on quickly. Don’t dwell on silence.</li>
+</ol>
+<p id="what-not-to-do-45">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>45.2 Example</h3>
+<div class="script">
+Teacher: “Quick game today. One word = 1 point. Ready?”
+Student: “Yes.”
+Teacher: “Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: “A.”
+Teacher: “Good—1 point. Next question: PC or console? Type A or B.”
+Student: “B.”
+Teacher: “Good—1 point. You earned 2 points. Well done.”
+</div>
+<h2 id="part-46">Part 46 — How to transition if he gets frustrated</h2>
+<h3>46.1 What to say</h3>
+<ul><li>“No problem—let’s try another one.”</li><li>“Okay—next question.”</li><li>“Let’s switch games.”</li><li>“No pressure—just pick one.”</li><li>“We’ll come back to it.”</li><li>“You’re doing fine—next one.”</li></ul>
+<p id="what-not-to-do-46">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<p>A refusal or a complaint is never scored — neither up nor down. Acknowledge it in one short sentence, then change the game.</p>
+<h3>46.2 Example</h3>
+<div class="script">
+Teacher: “Messi or Ronaldo? Type A or B.”
+Student: “I don’t know.”
+Teacher: “No problem—just pick one. A or B?”
+Student: “This is annoying.”
+Teacher: “Fair enough — we’ll drop that one. No points needed for it.”
+Teacher: “Let’s switch games. Quick one: Name a football team.”
+Student: “Barcelona.”
+Teacher: “Good—1 point. Next: Name a car brand.”
+Student: “Ferrari.”
+Teacher: “Nice—1 point. That’s 2 points — you’re doing fine.”
+</div>
+<h2 id="part-47">Part 47 — A game to build vocabulary</h2>
+<h3>47.1 Word tennis</h3>
+<ol>
+<li>Teacher says a word: “Football.”</li>
+<li>Student replies with a related word: “Goal.”</li>
+<li>Teacher says another word: “Phone.”</li>
+<li>Student replies: “Battery.”</li>
+<li>Keep going for 60 seconds.</li>
+<li>Count the words: “You got 6 words—nice.”</li>
+</ol>
+<h3>47.2 How to run it</h3>
+<ul><li>Use a timer: “You have 60 seconds.”</li><li>Use topics he likes: football, games, cars, tech.</li><li>Accept one-word answers.</li><li>Don’t correct too much. Focus on participation.</li><li>Praise effort: “Good—next word.”</li></ul>
+<h3>47.3 Example</h3>
+<div class="script">
+Teacher: “Football.”
+Student: “Goal.”
+Teacher: “Phone.”
+Student: “Battery.”
+Teacher: “Pizza.”
+Student: “Cheese.”
+Teacher: “Car.”
+Student: “Fast.”
+Teacher: “School.”
+Student: “Homework.”
+Teacher: “You got 5 words in 60 seconds. Nice.”
+</div>
+<h2 id="part-48">Part 48 — How to handle a sudden internet drop</h2>
+<h3>48.1 What to do</h3>
+<ol>
+<li>Wait 30–60 seconds.</li>
+<li>Send a message in chat: “Are you there?”</li>
+<li>If no response: “I’ll wait 1 more minute.”</li>
+<li>If still no response: “We’ll continue next time.”</li>
+<li>Don’t panic. Keep it calm.</li>
+</ol>
+<p id="what-not-to-do-48">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>48.2 Example</h3>
+<div class="script">
+Teacher: “Are you there?”
+Student: [no response]
+Teacher: “I’ll wait 1 more minute. If you can’t get back, no problem — we’ll pick it up next time.”
+Student: [reconnects]
+Teacher: “You’re back—nice. Let’s continue where we stopped.”
+Student: [does not return]
+Teacher: “We’ll pick this up next time. Well done today.”
+</div>
+<h2 id="part-49">Part 49 — 3-question rapid-fire script</h2>
+<div class="script">
+Teacher: “Quick game. One word = 1 point. Add the reason = 2 points. Ready?”
+Student: “Yes.”
+Teacher: “Question 1: Messi or Ronaldo? Type A or B. You have 10 seconds.”
+Student: “A.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. Question 2: PC or console? Type A or B. You have 10 seconds.”
+Student: “B.”
+Teacher: “Good—1 point. Add one word: ‘Console because…’”
+Student: “Console because games.”
+Teacher: “Nice—2 points. Question 3: Homework—yes or no? Type A or B.”
+Student: “No.”
+Teacher: “Good—1 point. Add one word: ‘No because…’”
+Student: “No because boring.”
+Teacher: “Nice—2 points. You earned 6 points. Well done.”
+</div>
+<h2 id="part-50">Part 50 — How to handle a technical glitch mid-game</h2>
+<h3>50.1 What to do</h3>
+<ol>
+<li>Pause the game: “Hold on—let’s reset.”</li>
+<li>Check the connection: “Can you see me?”</li>
+<li>Restart if needed: “Let’s try again.”</li>
+<li>Keep it light: “No problem—technical stuff happens.”</li>
+<li>Resume quickly: “Okay—next question.”</li>
+</ol>
+<p id="what-not-to-do-50">What not to do here is the same as in every other tricky moment — see <strong>Part 53</strong>.</p>
+<h3>50.2 Example</h3>
+<div class="script">
+Teacher: “Messi or Ronaldo? Type A or B.”
+Student: [glitch]
+Teacher: “Hold on—let’s reset.”
+Student: “Okay.”
+Teacher: “Can you see me?”
+Student: “Yes.”
+Teacher: “Okay—next question. Messi or Ronaldo? Type A or B.”
+Student: “A.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points.”
+</div>
+<h2 id="part-51">Part 51 — How to celebrate a small win together</h2>
+<h3>51.1 What to say</h3>
+<ul><li>“Nice—one word counts.”</li><li>“Good—2 points.”</li><li>“You’re doing great.”</li><li>“Nice upgrade.”</li><li>“That’s progress.”</li><li>“Well done.”</li></ul>
+<h3>51.2 How to celebrate</h3>
+<ol><li>Name the win: “You added a reason.”</li><li>Give points: “Nice—2 points.”</li><li>Keep the praise to one sentence — praise that runs long stops sounding like praise.</li><li>Move on quickly: “Next question.”</li><li>Use humour: “You’re on a roll.”</li></ol>
+<h3>51.3 Example</h3>
+<div class="script">
+Teacher: “Messi or Ronaldo? Type A or B.”
+Student: “A.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. You added a reason. That’s progress.”
+Student: “Okay.”
+Teacher: “Next question: PC or console? Type A or B.”
+Student: “B.”
+Teacher: “Good—1 point. You’re flying.”
+</div>
+<h2 id="part-52">Part 52 — A reset phrase for a bad mood</h2>
+<p>One sentence you can reuse whenever the mood drops, so you never have to improvise a rescue in the moment.</p>
+<div class="script">
+Teacher: “No pressure—let’s just pick one. Messi or Ronaldo?”
+Student: “Messi.”
+Teacher: “Good—1 point. Add one word: ‘Messi because…’”
+Student: “Messi — skill.”
+Teacher: “Nice—2 points. You’re back in the game.”
+</div>
+<h3>52.1 Variations</h3>
+<ul><li>“No pressure—just pick one.”</li><li>“Let’s keep it simple.”</li><li>“One word is enough.”</li><li>“We’ll try another one.”</li><li>“You’re doing fine—next one.”</li><li>“Let’s switch games.”</li><li>“No big deal—next question.”</li></ul>
+<h2 id="part-53">Part 53 — What actually goes wrong — one shared rulebook</h2>
+<p>Silence, refusal, “I don’t know”, a complaint, a zero-point round, a disconnected student: six different pictures, the same six moves. Every troubleshooting part earlier points here instead of repeating the list.</p>
+<h3>53.1 Six things never to do</h3>
+<ul>
+<li><strong>Never repeat the question.</strong> A second identical question is heard as pressure — change the question instead.</li>
+<li><strong>Never ask why.</strong> “Why are you silent / frustrated / leaving / so quiet?” turns a task problem into a personal one.</li>
+<li><strong>Never show frustration.</strong> He will read your face faster than your words; lower the bar and move on.</li>
+<li><strong>Never make it personal.</strong> Describe the task, not the student: “That one was hard”, not “You’re not trying”.</li>
+<li><strong>Never turn it into a power struggle.</strong> If he will not answer, the next question wins the round — not you.</li>
+<li><strong>Never force speech.</strong> Chat is a full answer; so is an emoji.</li>
+</ul>
+<h3>53.2 The five-move response</h3>
+<ol>
+<li>Acknowledge it in one short sentence: “Fair enough.” / “No problem.”</li>
+<li>Make the task smaller: A or B, one word, type instead of speak.</li>
+<li>Give 10 seconds, then move on whether or not he answers.</li>
+<li>Change the game, not the lesson.</li>
+<li>Come back to it later — same lesson, or next time.</li>
+</ol>
+<h3>53.3 What is never scored</h3>
+<ul>
+<li>A refusal, a silence, “I don’t know”, a complaint or a technical failure: none of these earns points and none costs points — the round simply ends.</li>
+<li>A genuine attempt always earns at least 1 point, even if the answer is wrong.</li>
+<li>The only bonus is for a funny or creative answer (see the point rules in <strong>Part 21</strong>).</li>
+</ul>
+<h2 id="part-54">Part 54 — Quick teacher tips (master list)</h2>
+<ul>
+<li>Keep it fast. Don’t wait too long for an answer.</li>
+<li>Use points. Make it feel like a game.</li>
+<li>Accept one word first — the upgrade is the whole game, so never reject a one-word answer.</li>
+<li>Use humour. Silly topics lower resistance.</li>
+<li>Don’t push. If he gives one word, accept it and move on.</li>
+<li>Praise effort. “Good—now add one word.”</li>
+<li>Use chat. Typing is easier than speaking.</li>
+<li>Give choices. A/B questions are easier than open questions.</li>
+<li>Make it competitive. Points, timers, and small prizes help.</li>
+<li>Keep it short. 30 seconds is enough.</li>
+<li>Model first. Always give one example before asking students to produce.</li>
+<li>Use timers. Short, visible timers keep energy high and prevent overthinking.</li>
+<li>Pair before whole class. Let students rehearse in pairs before speaking publicly.</li>
+<li>Accept partial answers. Reward effort and communication, not just perfection.</li>
+<li>Recycle language. Reuse words and structures from previous lessons in new contexts.</li>
+<li>Keep it playful. Games, role-plays, and storytelling make practice feel less like a test.</li>
+<li>If you export this to PDF, open the PDF once and check the emoji lists (Parts 3, 5, 6 and 8): they are in colour in a browser and in chat, but some PDF exports print them in black and white or as an empty box.</li>
+</ul>
+<h2 id="part-55">Part 55 — Quick-reference 45-minute class frame</h2>
+<div class="tw"><table>
+<thead><tr><th>Minutes</th><th>Stage</th></tr></thead>
+<tr><td>0–3</td><td>Warm-up game (A/B + points + timer)</td></tr>
+<tr><td>3–4</td><td>Bridge to topic</td></tr>
+<tr><td>4–35</td><td>Main lesson, changing activity every 5–8 min</td></tr>
+<tr><td>35–42</td><td>Speaking/review game with the same point system</td></tr>
+<tr><td>42–45</td><td>Wrap-up: score, one-sentence recap, sign-off, exit ticket</td></tr>
+</table></div>
+<p class="note">Note: lesson timings in this section are a suggested frame. Web research informed the activity types (chat waterfall, exit tickets, sentence starters, reluctant-learner strategies); scripts and student-specific plans are original adaptations.</p>
+<p class="note">End of document. This compilation includes every warm-up idea, prompt list, game format, script, strategy, and classroom-management tip given in the conversation.</p>
+</main>
+
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+<script>
+/* ESL Teen Warm-Ups & Engagement Toolkit
+ * Table of contents, drawer, scroll tracking, progress bar, back-to-top.
+ * No dependencies. Degrades gracefully: without JS the document is fully readable,
+ * and the contents list is still a working set of in-page links.
+ */
+(function () {
+  'use strict';
+
+  var bar = document.querySelector('.progress');
+  var toc = document.getElementById('toc');
+  var tocList = document.getElementById('toc-list');
+  var pointer = document.querySelector('.toc-pointer');
+  var backdrop = document.querySelector('.backdrop');
+  var toTop = document.querySelector('.to-top');
+  var items = [];          // [{link, heading}]
+  var activeIndex = -1;
+  var desktop = window.matchMedia('(min-width: 1024px)');
+
+  /* Build a plain-text label: strip quotes/dashes, cap length. */
+  function label(text) {
+    var t = text.replace(/\s+/g, ' ').trim();
+    var m = t.match(/^Part\s+\d+\s+[—–-]\s*(.+)$/);
+    if (m) { t = m[1]; }
+    return t.length > 58 ? t.slice(0, 55).replace(/[,;:\s]+\S*$/, '') + '…' : t;
+  }
+
+  /* ---------- 1. build the contents list from the headings ---------- */
+  function buildToc() {
+    if (!tocList) { return; }
+    /* prefer a pre-rendered list (works without JS) over generating one */
+    var existing = tocList.querySelectorAll('a[href^="#"]');
+    if (existing.length) {
+      Array.prototype.forEach.call(existing, function (a, i) {
+        var id = a.getAttribute('href').slice(1);
+        var h = document.getElementById(id);
+        if (!h) { return; }
+        items.push({ link: a, heading: h, order: i });
+        a.setAttribute('aria-current', 'false');
+      });
+    }
+    if (!items.length) {
+      var heads = document.querySelectorAll('.page h2[id]');
+      Array.prototype.forEach.call(heads, function (h, i) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.innerHTML = '<span class="n">' + (i + 1) + '</span><span>' +
+          label(h.textContent).replace(/[&<>]/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c];
+          }) + '</span>';
+        a.setAttribute('aria-current', 'false');
+        li.appendChild(a);
+        tocList.appendChild(li);
+        items.push({ link: a, heading: h, order: i });
+      });
+    }
+  }
+
+  /* ---------- 2. drawer open/close (mobile + tablet) ---------- */
+  function isOpen() { return toc && toc.getAttribute('data-open') === 'true'; }
+
+  function setOpen(open, focusTarget) {
+    if (!toc || desktop.matches) { return; }
+    toc.setAttribute('data-open', open ? 'true' : 'false');
+    toc.setAttribute('aria-hidden', open ? 'false' : 'true');
+    if (backdrop) { backdrop.setAttribute('data-open', open ? 'true' : 'false'); }
+    /* scroll lock is handled above via html/body classes */
+    Array.prototype.forEach.call(document.querySelectorAll('.toc-toggle'), function (b) {
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    if (open) {
+      document.documentElement.classList.add('drawer-open');
+      document.body.classList.add('drawer-open');
+      var first = tocList && tocList.querySelector('a');
+      if (focusTarget && first) {
+        /* wait one frame: the drawer is visibility:hidden until the class lands */
+        window.requestAnimationFrame(function () {
+          window.requestAnimationFrame(function () { first.focus({ preventScroll: true }); });
+        });
+      }
+      syncActive(true);
+    } else {
+      document.documentElement.classList.remove('drawer-open');
+      document.body.classList.remove('drawer-open');
+    }
+    if (!open && document.activeElement && toc.contains(document.activeElement)) {
+      var t = document.querySelector('.toc-toggle');
+      if (t) { t.focus(); }
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.toc-toggle'), function (b) {
+    b.addEventListener('click', function () { setOpen(!isOpen(), true); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close-toc]'), function (b) {
+    b.addEventListener('click', function () { setOpen(false); });
+  });
+  if (backdrop) { backdrop.addEventListener('click', function () { setOpen(false); }); }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { setOpen(false); }
+    /* focus trap while the drawer is open */
+    if (e.key === 'Tab' && isOpen()) {
+      var f = toc.querySelectorAll('a[href],button');
+      if (!f.length) { return; }
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  desktop.addEventListener('change', function () {
+    setOpen(false);
+    if (toc) {
+      toc.setAttribute('data-open', 'false');
+      toc.setAttribute('aria-hidden', desktop.matches ? 'false' : 'true');
+    }
+  });
+
+  /* ---------- 3. heading links: draw attention on arrival ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function (a) {
+    a.addEventListener('click', function () {
+      var id = a.getAttribute('href');
+      if (id === '#') { return; }
+      var target = document.querySelector(id);
+      if (!target) { return; }
+      if (target.tagName && target.tagName.toLowerCase() === 'h2') {
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+        target.classList.add('is-target');
+        setTimeout(function () { target.classList.remove('is-target'); }, 1200);
+      }
+      if (isOpen()) { setOpen(false); }
+    });
+  });
+
+  /* ---------- 4. scroll tracking: current section + pointer + progress ---------- */
+  var ticking = false;
+
+  function currentIndex() {
+    var y = window.pageYOffset + (parseInt(getComputedStyle(document.documentElement)
+      .getPropertyValue('--bar-h'), 10) || 56) + 28;
+    var idx = 0;
+    for (var i = 0; i < items.length; i++) {
+      var top = items[i].heading.getBoundingClientRect().top + window.pageYOffset;
+      if (top <= y) { idx = i; } else { break; }
+    }
+    return idx;
+  }
+
+  function syncActive(scrollIntoView) {
+    if (!items.length) { return; }
+    var idx = currentIndex();
+    if (idx === activeIndex && !scrollIntoView) { return; }
+    activeIndex = idx;
+    items.forEach(function (it, i) {
+      it.link.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+    if (pointer) {
+      var link = items[idx].link;
+      pointer.style.transform = 'translateY(' + (link.offsetTop + (link.offsetHeight / 2) - 5) + 'px)';
+    }
+    if (scrollIntoView && tocList) {
+      var link = items[idx].link;
+      var target = link.offsetTop - tocList.clientHeight / 2 + link.offsetHeight / 2;
+      tocList.scrollTop = Math.max(0, target);
+    }
+  }
+
+  function onScroll() {
+    if (ticking) { return; }
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      ticking = false;
+      if (items.length) { syncActive(false); }
+      if (bar) {
+        var doc = document.documentElement;
+        var max = doc.scrollHeight - window.innerHeight;
+        var pct = max > 0 ? (window.pageYOffset / max) * 100 : 0;
+        bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+        bar.setAttribute('aria-valuenow', String(Math.round(pct)));
+      }
+      if (toTop) {
+        toTop.setAttribute('data-visible', window.pageYOffset > 600 ? 'true' : 'false');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', function () { syncActive(false); }, { passive: true });
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      var h = document.querySelector('.page h1');
+      if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+    });
+  }
+
+  /* ---------- 4b. skip link moves focus, not only scroll ---------- */
+  var skip = document.querySelector('.skip-link');
+  if (skip) {
+    skip.addEventListener('click', function () {
+      var main = document.getElementById('content');
+      if (main) { main.focus({ preventScroll: true }); }
+    });
+  }
+
+  /* ---------- 5. init ---------- */
+  document.documentElement.classList.add('js');
+  /* the marker must live inside the scrolling list to line up with the items */
+  if (pointer && tocList) { tocList.insertBefore(pointer, tocList.firstChild); }
+  buildToc();
+  if (toc && !desktop.matches) {
+    toc.setAttribute('data-open', 'false');
+    toc.setAttribute('aria-hidden', 'true');
+  } else if (toc) {
+    toc.setAttribute('aria-hidden', 'false');
+  }
+  syncActive(false);
+  onScroll();
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a651dd4e2f6df11f',t:'MTc5NjQ2MTI2OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a651dd4e2f6df11f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
